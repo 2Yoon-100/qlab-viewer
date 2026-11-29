@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-29T02:08:14.263976+00:00",
+ "generated_at": "2026-11-29T07:15:42.471758+00:00",
  "new_entries_observed": 776,
  "latest_entry_date": "2026-11-27",
  "market_health": [
   {
    "market": "ALT",
-   "latest_price_date": "2026-11-27",
+   "latest_price_date": "2026-11-28",
    "oldest_open_price_date": "2026-09-12",
    "open_missing_date": 0
   },
@@ -17,8 +17,8 @@
   },
   {
    "market": "MAJOR",
-   "latest_price_date": "2026-11-27",
-   "oldest_open_price_date": "2026-11-27",
+   "latest_price_date": "2026-11-28",
+   "oldest_open_price_date": "2026-11-28",
    "open_missing_date": 0
   },
   {
@@ -42,7 +42,7 @@
  ],
  "markets_last": {
   "FORWARD": "2026-07-12",
-  "COIN": "2026-11-28",
+  "COIN": "2026-11-29",
   "KR": "2026-11-29",
   "US": "2026-11-29"
  },
@@ -60,8 +60,8 @@
  "live": {
   "n_tracked": 791,
   "n_with_ret": 788,
-  "avg_ret": -10.58,
-  "positive_ratio": 32.7,
+  "avg_ret": -11.15,
+  "positive_ratio": 31.6,
   "latest_close_date": "2026-11-27",
   "latest_close_n": 9,
   "updated_at": "2026-11-28T03:22:31.869945+00:00",
@@ -73,7 +73,7 @@
   },
   "markets_last": {
    "FORWARD": "2026-07-12",
-   "COIN": "2026-11-28",
+   "COIN": "2026-11-29",
    "KR": "2026-11-29",
    "US": "2026-11-29"
   }
@@ -139,8 +139,8 @@
   },
   {
    "market": "COIN",
-   "date": "2026-11-28",
-   "data_asof": "2026-11-27",
+   "date": "2026-11-29",
+   "data_asof": "2026-11-28",
    "status": "partial",
    "failed_prices": 3,
    "discovery": {
@@ -148,7 +148,7 @@
     "new_candidates": 0,
     "failed": 0
    },
-   "observed_at": "2026-11-28T07:37:43.267562+00:00",
+   "observed_at": "2026-11-29T07:11:28.870712+00:00",
    "source": "latest_run_report"
   },
   {
