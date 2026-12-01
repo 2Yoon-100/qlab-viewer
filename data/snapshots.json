@@ -7184,5 +7184,24 @@
    "new_candidates": 2
   },
   "avg_ret_from_entry": -11.496
+ },
+ {
+  "date": "2026-12-02",
+  "market": "COIN",
+  "prev_hash": "613fb0ebc25d98d85f43f9c0a9f608394b3ffdd7160aa9eae0113ce0d53db2f4",
+  "today_hash": "d15372f01d5a0d37408941a819e73bf804d9983b583957009f198370ae6b7685",
+  "n_active": 111,
+  "n_closed": 0,
+  "n_failed": 3,
+  "n_tracking": 111,
+  "n_isolated": 0,
+  "data_asof": "2026-11-30",
+  "status": "partial",
+  "discovery": {
+   "failed": 3,
+   "scanned": 524,
+   "new_candidates": 0
+  },
+  "avg_ret_from_entry": -20.152
  }
 ]
