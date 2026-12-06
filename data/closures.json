@@ -1,50 +1,340 @@
 [
  {
-  "sid": "20261126-900270-open",
-  "ticker": "900270",
-  "market": "KR",
-  "rule": "A-last",
+  "sid": "20261121-ALGOUSDT-open",
+  "ticker": "ALGOUSDT",
+  "market": "MAJOR",
+  "rule": "B-last",
   "reason": "TP50",
-  "ret_from_entry": 60.68,
-  "ret_ref": 60.68,
+  "ret_from_entry": 74.9,
+  "ret_ref": 74.9,
   "buys": 1,
-  "hold_days": 6,
-  "date": "2026-12-04",
+  "hold_days": 14,
+  "date": "2026-12-05",
   "path": [
    {
     "day": 0,
     "ret": 0.0,
-    "date": "2026-11-26"
+    "date": "2026-11-21"
    },
    {
     "day": 1,
-    "ret": 4.29,
-    "date": "2026-11-27"
+    "ret": 0.8,
+    "date": "2026-11-22"
    },
    {
     "day": 2,
-    "ret": 12.18,
-    "date": "2026-11-30"
+    "ret": 8.81,
+    "date": "2026-11-23"
    },
    {
     "day": 3,
-    "ret": 13.37,
-    "date": "2026-12-01"
+    "ret": 5.34,
+    "date": "2026-11-24"
    },
    {
     "day": 4,
-    "ret": 13.97,
-    "date": "2026-12-02"
+    "ret": 4.54,
+    "date": "2026-11-25"
    },
    {
     "day": 5,
-    "ret": 48.6,
-    "date": "2026-12-03"
+    "ret": 9.48,
+    "date": "2026-11-26"
    },
    {
     "day": 6,
-    "ret": 60.68,
+    "ret": 8.54,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 7,
+    "ret": 3.87,
+    "date": "2026-11-28"
+   },
+   {
+    "day": 8,
+    "ret": 4.94,
+    "date": "2026-11-29"
+   },
+   {
+    "day": 9,
+    "ret": 5.74,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 10,
+    "ret": 7.08,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 11,
+    "ret": 6.14,
+    "date": "2026-12-02"
+   },
+   {
+    "day": 12,
+    "ret": 25.5,
+    "date": "2026-12-03"
+   },
+   {
+    "day": 13,
+    "ret": 40.99,
     "date": "2026-12-04"
+   },
+   {
+    "day": 14,
+    "ret": 74.9,
+    "date": "2026-12-05"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
+  "sid": "20261115-CKBUSDT-open",
+  "ticker": "CKBUSDT",
+  "market": "ALT",
+  "rule": "B-last",
+  "reason": "TP50",
+  "ret_from_entry": 114.9,
+  "ret_ref": 114.9,
+  "buys": 1,
+  "hold_days": 20,
+  "date": "2026-12-05",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-11-15"
+   },
+   {
+    "day": 1,
+    "ret": 3.81,
+    "date": "2026-11-16"
+   },
+   {
+    "day": 2,
+    "ret": 8.46,
+    "date": "2026-11-17"
+   },
+   {
+    "day": 3,
+    "ret": 4.17,
+    "date": "2026-11-18"
+   },
+   {
+    "day": 4,
+    "ret": 1.19,
+    "date": "2026-11-19"
+   },
+   {
+    "day": 5,
+    "ret": -5.6,
+    "date": "2026-11-20"
+   },
+   {
+    "day": 6,
+    "ret": -5.48,
+    "date": "2026-11-21"
+   },
+   {
+    "day": 7,
+    "ret": -6.67,
+    "date": "2026-11-22"
+   },
+   {
+    "day": 8,
+    "ret": -8.22,
+    "date": "2026-11-23"
+   },
+   {
+    "day": 9,
+    "ret": -10.37,
+    "date": "2026-11-24"
+   },
+   {
+    "day": 10,
+    "ret": -3.93,
+    "date": "2026-11-25"
+   },
+   {
+    "day": 11,
+    "ret": -0.24,
+    "date": "2026-11-26"
+   },
+   {
+    "day": 12,
+    "ret": -0.72,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 13,
+    "ret": -7.03,
+    "date": "2026-11-28"
+   },
+   {
+    "day": 14,
+    "ret": -7.15,
+    "date": "2026-11-29"
+   },
+   {
+    "day": 15,
+    "ret": -1.67,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 16,
+    "ret": -3.46,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 17,
+    "ret": -4.77,
+    "date": "2026-12-02"
+   },
+   {
+    "day": 18,
+    "ret": 8.7,
+    "date": "2026-12-03"
+   },
+   {
+    "day": 19,
+    "ret": 12.16,
+    "date": "2026-12-04"
+   },
+   {
+    "day": 20,
+    "ret": 114.9,
+    "date": "2026-12-05"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
+  "sid": "20261115-CKBUSDT-open",
+  "ticker": "CKBUSDT",
+  "market": "ALT",
+  "rule": "A-last",
+  "reason": "TP100",
+  "ret_from_entry": 114.9,
+  "ret_ref": 114.9,
+  "buys": 1,
+  "hold_days": 20,
+  "date": "2026-12-05",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-11-15"
+   },
+   {
+    "day": 1,
+    "ret": 3.81,
+    "date": "2026-11-16"
+   },
+   {
+    "day": 2,
+    "ret": 8.46,
+    "date": "2026-11-17"
+   },
+   {
+    "day": 3,
+    "ret": 4.17,
+    "date": "2026-11-18"
+   },
+   {
+    "day": 4,
+    "ret": 1.19,
+    "date": "2026-11-19"
+   },
+   {
+    "day": 5,
+    "ret": -5.6,
+    "date": "2026-11-20"
+   },
+   {
+    "day": 6,
+    "ret": -5.48,
+    "date": "2026-11-21"
+   },
+   {
+    "day": 7,
+    "ret": -6.67,
+    "date": "2026-11-22"
+   },
+   {
+    "day": 8,
+    "ret": -8.22,
+    "date": "2026-11-23"
+   },
+   {
+    "day": 9,
+    "ret": -10.37,
+    "date": "2026-11-24"
+   },
+   {
+    "day": 10,
+    "ret": -3.93,
+    "date": "2026-11-25"
+   },
+   {
+    "day": 11,
+    "ret": -0.24,
+    "date": "2026-11-26"
+   },
+   {
+    "day": 12,
+    "ret": -0.72,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 13,
+    "ret": -7.03,
+    "date": "2026-11-28"
+   },
+   {
+    "day": 14,
+    "ret": -7.15,
+    "date": "2026-11-29"
+   },
+   {
+    "day": 15,
+    "ret": -1.67,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 16,
+    "ret": -3.46,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 17,
+    "ret": -4.77,
+    "date": "2026-12-02"
+   },
+   {
+    "day": 18,
+    "ret": 8.7,
+    "date": "2026-12-03"
+   },
+   {
+    "day": 19,
+    "ret": 12.16,
+    "date": "2026-12-04"
+   },
+   {
+    "day": 20,
+    "ret": 114.9,
+    "date": "2026-12-05"
    }
   ],
   "quality_score": null,
@@ -105,6 +395,116 @@
   "voided": false
  },
  {
+  "sid": "20261126-900270-open",
+  "ticker": "900270",
+  "market": "KR",
+  "rule": "A-last",
+  "reason": "TP50",
+  "ret_from_entry": 60.68,
+  "ret_ref": 60.68,
+  "buys": 1,
+  "hold_days": 6,
+  "date": "2026-12-04",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-11-26"
+   },
+   {
+    "day": 1,
+    "ret": 4.29,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 2,
+    "ret": 12.18,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 3,
+    "ret": 13.37,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 4,
+    "ret": 13.97,
+    "date": "2026-12-02"
+   },
+   {
+    "day": 5,
+    "ret": 48.6,
+    "date": "2026-12-03"
+   },
+   {
+    "day": 6,
+    "ret": 60.68,
+    "date": "2026-12-04"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
+  "sid": "20261126-900270-open",
+  "ticker": "900270",
+  "market": "KR",
+  "rule": "B-last",
+  "reason": "TP50",
+  "ret_from_entry": 60.68,
+  "ret_ref": 60.68,
+  "buys": 1,
+  "hold_days": 6,
+  "date": "2026-12-04",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-11-26"
+   },
+   {
+    "day": 1,
+    "ret": 4.29,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 2,
+    "ret": 12.18,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 3,
+    "ret": 13.37,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 4,
+    "ret": 13.97,
+    "date": "2026-12-02"
+   },
+   {
+    "day": 5,
+    "ret": 48.6,
+    "date": "2026-12-03"
+   },
+   {
+    "day": 6,
+    "ret": 60.68,
+    "date": "2026-12-04"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
   "sid": "20261106-DRUG-open",
   "ticker": "DRUG",
   "market": "US-NASDAQ",
@@ -345,51 +745,41 @@
   "voided": false
  },
  {
-  "sid": "20261126-900270-open",
-  "ticker": "900270",
-  "market": "KR",
+  "sid": "20261127-QXL-open",
+  "ticker": "QXL",
+  "market": "US-NASDAQ",
   "rule": "B-last",
   "reason": "TP50",
-  "ret_from_entry": 60.68,
-  "ret_ref": 60.68,
+  "ret_from_entry": 74.48,
+  "ret_ref": 74.48,
   "buys": 1,
-  "hold_days": 6,
-  "date": "2026-12-04",
+  "hold_days": 4,
+  "date": "2026-12-03",
   "path": [
    {
     "day": 0,
     "ret": 0.0,
-    "date": "2026-11-26"
-   },
-   {
-    "day": 1,
-    "ret": 4.29,
     "date": "2026-11-27"
    },
    {
-    "day": 2,
-    "ret": 12.18,
+    "day": 1,
+    "ret": -13.39,
     "date": "2026-11-30"
    },
    {
-    "day": 3,
-    "ret": 13.37,
+    "day": 2,
+    "ret": -16.11,
     "date": "2026-12-01"
    },
    {
-    "day": 4,
-    "ret": 13.97,
+    "day": 3,
+    "ret": -16.32,
     "date": "2026-12-02"
    },
    {
-    "day": 5,
-    "ret": 48.6,
+    "day": 4,
+    "ret": 74.48,
     "date": "2026-12-03"
-   },
-   {
-    "day": 6,
-    "ret": 60.68,
-    "date": "2026-12-04"
    }
   ],
   "quality_score": null,
@@ -400,45 +790,440 @@
   "voided": false
  },
  {
-  "sid": "20261126-0053F0-open",
-  "ticker": "0053F0",
-  "market": "KR",
+  "sid": "20261118-PSQL-open",
+  "ticker": "PSQL",
+  "market": "US-NASDAQ",
   "rule": "B-last",
   "reason": "TP50",
-  "ret_from_entry": 97.92,
-  "ret_ref": 97.92,
+  "ret_from_entry": 57.41,
+  "ret_ref": 57.41,
   "buys": 1,
-  "hold_days": 5,
+  "hold_days": 10,
   "date": "2026-12-03",
   "path": [
    {
     "day": 0,
     "ret": 0.0,
-    "date": "2026-11-26"
+    "date": "2026-11-18"
    },
    {
     "day": 1,
-    "ret": 11.28,
-    "date": "2026-11-27"
+    "ret": -7.41,
+    "date": "2026-11-19"
    },
    {
     "day": 2,
-    "ret": 34.38,
-    "date": "2026-11-30"
+    "ret": 1.85,
+    "date": "2026-11-20"
    },
    {
     "day": 3,
-    "ret": 56.6,
-    "date": "2026-12-01"
+    "ret": 14.81,
+    "date": "2026-11-23"
    },
    {
     "day": 4,
-    "ret": 81.86,
-    "date": "2026-12-02"
+    "ret": 4.01,
+    "date": "2026-11-24"
    },
    {
     "day": 5,
-    "ret": 97.92,
+    "ret": 13.58,
+    "date": "2026-11-25"
+   },
+   {
+    "day": 6,
+    "ret": 17.59,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 7,
+    "ret": 25.62,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 8,
+    "ret": 25.62,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 9,
+    "ret": 39.81,
+    "date": "2026-12-02"
+   },
+   {
+    "day": 10,
+    "ret": 57.41,
+    "date": "2026-12-03"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
+  "sid": "20261118-PSQL-open",
+  "ticker": "PSQL",
+  "market": "US-NASDAQ",
+  "rule": "A-last",
+  "reason": "TP50",
+  "ret_from_entry": 57.41,
+  "ret_ref": 57.41,
+  "buys": 1,
+  "hold_days": 10,
+  "date": "2026-12-03",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-11-18"
+   },
+   {
+    "day": 1,
+    "ret": -7.41,
+    "date": "2026-11-19"
+   },
+   {
+    "day": 2,
+    "ret": 1.85,
+    "date": "2026-11-20"
+   },
+   {
+    "day": 3,
+    "ret": 14.81,
+    "date": "2026-11-23"
+   },
+   {
+    "day": 4,
+    "ret": 4.01,
+    "date": "2026-11-24"
+   },
+   {
+    "day": 5,
+    "ret": 13.58,
+    "date": "2026-11-25"
+   },
+   {
+    "day": 6,
+    "ret": 17.59,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 7,
+    "ret": 25.62,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 8,
+    "ret": 25.62,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 9,
+    "ret": 39.81,
+    "date": "2026-12-02"
+   },
+   {
+    "day": 10,
+    "ret": 57.41,
+    "date": "2026-12-03"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
+  "sid": "20261027-376900-open",
+  "ticker": "376900",
+  "market": "KR",
+  "rule": "A-last",
+  "reason": "TP50",
+  "ret_from_entry": 51.39,
+  "ret_ref": 51.39,
+  "buys": 1,
+  "hold_days": 27,
+  "date": "2026-12-03",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-10-27"
+   },
+   {
+    "day": 1,
+    "ret": -2.71,
+    "date": "2026-10-28"
+   },
+   {
+    "day": 2,
+    "ret": 14.48,
+    "date": "2026-10-29"
+   },
+   {
+    "day": 3,
+    "ret": 0.66,
+    "date": "2026-10-30"
+   },
+   {
+    "day": 4,
+    "ret": 3.26,
+    "date": "2026-11-02"
+   },
+   {
+    "day": 5,
+    "ret": 20.39,
+    "date": "2026-11-03"
+   },
+   {
+    "day": 6,
+    "ret": 18.82,
+    "date": "2026-11-04"
+   },
+   {
+    "day": 7,
+    "ret": 12.3,
+    "date": "2026-11-05"
+   },
+   {
+    "day": 8,
+    "ret": 6.45,
+    "date": "2026-11-06"
+   },
+   {
+    "day": 9,
+    "ret": 1.93,
+    "date": "2026-11-09"
+   },
+   {
+    "day": 10,
+    "ret": 9.59,
+    "date": "2026-11-10"
+   },
+   {
+    "day": 11,
+    "ret": 15.44,
+    "date": "2026-11-11"
+   },
+   {
+    "day": 12,
+    "ret": 7.48,
+    "date": "2026-11-12"
+   },
+   {
+    "day": 13,
+    "ret": 5.19,
+    "date": "2026-11-13"
+   },
+   {
+    "day": 14,
+    "ret": -2.35,
+    "date": "2026-11-16"
+   },
+   {
+    "day": 15,
+    "ret": -4.58,
+    "date": "2026-11-17"
+   },
+   {
+    "day": 16,
+    "ret": -4.1,
+    "date": "2026-11-18"
+   },
+   {
+    "day": 17,
+    "ret": -2.35,
+    "date": "2026-11-19"
+   },
+   {
+    "day": 18,
+    "ret": -4.1,
+    "date": "2026-11-20"
+   },
+   {
+    "day": 19,
+    "ret": 1.87,
+    "date": "2026-11-23"
+   },
+   {
+    "day": 20,
+    "ret": 1.63,
+    "date": "2026-11-24"
+   },
+   {
+    "day": 21,
+    "ret": 7.66,
+    "date": "2026-11-25"
+   },
+   {
+    "day": 22,
+    "ret": 15.5,
+    "date": "2026-11-26"
+   },
+   {
+    "day": 23,
+    "ret": 24.85,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 24,
+    "ret": 39.32,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 25,
+    "ret": 39.02,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 26,
+    "ret": 39.93,
+    "date": "2026-12-02"
+   },
+   {
+    "day": 27,
+    "ret": 51.39,
+    "date": "2026-12-03"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
+  "sid": "20261102-CCTG-open",
+  "ticker": "CCTG",
+  "market": "US-NASDAQ",
+  "rule": "B-last",
+  "reason": "TP50",
+  "ret_from_entry": 112.98,
+  "ret_ref": 112.98,
+  "buys": 1,
+  "hold_days": 22,
+  "date": "2026-12-03",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-11-02"
+   },
+   {
+    "day": 1,
+    "ret": 15.22,
+    "date": "2026-11-03"
+   },
+   {
+    "day": 2,
+    "ret": 2.42,
+    "date": "2026-11-04"
+   },
+   {
+    "day": 3,
+    "ret": -4.5,
+    "date": "2026-11-05"
+   },
+   {
+    "day": 4,
+    "ret": 6.92,
+    "date": "2026-11-06"
+   },
+   {
+    "day": 5,
+    "ret": 15.57,
+    "date": "2026-11-09"
+   },
+   {
+    "day": 6,
+    "ret": 14.53,
+    "date": "2026-11-10"
+   },
+   {
+    "day": 7,
+    "ret": 10.73,
+    "date": "2026-11-11"
+   },
+   {
+    "day": 8,
+    "ret": 14.53,
+    "date": "2026-11-12"
+   },
+   {
+    "day": 9,
+    "ret": 12.8,
+    "date": "2026-11-13"
+   },
+   {
+    "day": 10,
+    "ret": 10.73,
+    "date": "2026-11-16"
+   },
+   {
+    "day": 11,
+    "ret": 9.69,
+    "date": "2026-11-17"
+   },
+   {
+    "day": 12,
+    "ret": 4.84,
+    "date": "2026-11-18"
+   },
+   {
+    "day": 13,
+    "ret": 2.42,
+    "date": "2026-11-19"
+   },
+   {
+    "day": 14,
+    "ret": 14.53,
+    "date": "2026-11-20"
+   },
+   {
+    "day": 15,
+    "ret": 3.11,
+    "date": "2026-11-23"
+   },
+   {
+    "day": 16,
+    "ret": -19.55,
+    "date": "2026-11-24"
+   },
+   {
+    "day": 17,
+    "ret": -30.8,
+    "date": "2026-11-25"
+   },
+   {
+    "day": 18,
+    "ret": -18.51,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 19,
+    "ret": 1.21,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 20,
+    "ret": -13.49,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 21,
+    "ret": -13.41,
+    "date": "2026-12-02"
+   },
+   {
+    "day": 22,
+    "ret": 112.98,
     "date": "2026-12-03"
    }
   ],
@@ -1185,155 +1970,55 @@
   "voided": false
  },
  {
-  "sid": "20261027-376900-open",
-  "ticker": "376900",
-  "market": "KR",
-  "rule": "A-last",
+  "sid": "20261123-IDAI-open",
+  "ticker": "IDAI",
+  "market": "US-NASDAQ",
+  "rule": "B-last",
   "reason": "TP50",
-  "ret_from_entry": 51.39,
-  "ret_ref": 51.39,
+  "ret_from_entry": 54.13,
+  "ret_ref": 54.13,
   "buys": 1,
-  "hold_days": 27,
+  "hold_days": 7,
   "date": "2026-12-03",
   "path": [
    {
     "day": 0,
     "ret": 0.0,
-    "date": "2026-10-27"
-   },
-   {
-    "day": 1,
-    "ret": -2.71,
-    "date": "2026-10-28"
-   },
-   {
-    "day": 2,
-    "ret": 14.48,
-    "date": "2026-10-29"
-   },
-   {
-    "day": 3,
-    "ret": 0.66,
-    "date": "2026-10-30"
-   },
-   {
-    "day": 4,
-    "ret": 3.26,
-    "date": "2026-11-02"
-   },
-   {
-    "day": 5,
-    "ret": 20.39,
-    "date": "2026-11-03"
-   },
-   {
-    "day": 6,
-    "ret": 18.82,
-    "date": "2026-11-04"
-   },
-   {
-    "day": 7,
-    "ret": 12.3,
-    "date": "2026-11-05"
-   },
-   {
-    "day": 8,
-    "ret": 6.45,
-    "date": "2026-11-06"
-   },
-   {
-    "day": 9,
-    "ret": 1.93,
-    "date": "2026-11-09"
-   },
-   {
-    "day": 10,
-    "ret": 9.59,
-    "date": "2026-11-10"
-   },
-   {
-    "day": 11,
-    "ret": 15.44,
-    "date": "2026-11-11"
-   },
-   {
-    "day": 12,
-    "ret": 7.48,
-    "date": "2026-11-12"
-   },
-   {
-    "day": 13,
-    "ret": 5.19,
-    "date": "2026-11-13"
-   },
-   {
-    "day": 14,
-    "ret": -2.35,
-    "date": "2026-11-16"
-   },
-   {
-    "day": 15,
-    "ret": -4.58,
-    "date": "2026-11-17"
-   },
-   {
-    "day": 16,
-    "ret": -4.1,
-    "date": "2026-11-18"
-   },
-   {
-    "day": 17,
-    "ret": -2.35,
-    "date": "2026-11-19"
-   },
-   {
-    "day": 18,
-    "ret": -4.1,
-    "date": "2026-11-20"
-   },
-   {
-    "day": 19,
-    "ret": 1.87,
     "date": "2026-11-23"
    },
    {
-    "day": 20,
-    "ret": 1.63,
+    "day": 1,
+    "ret": -3.21,
     "date": "2026-11-24"
    },
    {
-    "day": 21,
-    "ret": 7.66,
+    "day": 2,
+    "ret": -9.52,
     "date": "2026-11-25"
    },
    {
-    "day": 22,
-    "ret": 15.5,
-    "date": "2026-11-26"
-   },
-   {
-    "day": 23,
-    "ret": 24.85,
+    "day": 3,
+    "ret": -9.0,
     "date": "2026-11-27"
    },
    {
-    "day": 24,
-    "ret": 39.32,
+    "day": 4,
+    "ret": 14.15,
     "date": "2026-11-30"
    },
    {
-    "day": 25,
-    "ret": 39.02,
+    "day": 5,
+    "ret": 16.78,
     "date": "2026-12-01"
    },
    {
-    "day": 26,
-    "ret": 39.93,
+    "day": 6,
+    "ret": 32.04,
     "date": "2026-12-02"
    },
    {
-    "day": 27,
-    "ret": 51.39,
+    "day": 7,
+    "ret": 54.13,
     "date": "2026-12-03"
    }
   ],
@@ -1655,396 +2340,6 @@
   "voided": false
  },
  {
-  "sid": "20261127-QXL-open",
-  "ticker": "QXL",
-  "market": "US-NASDAQ",
-  "rule": "B-last",
-  "reason": "TP50",
-  "ret_from_entry": 74.48,
-  "ret_ref": 74.48,
-  "buys": 1,
-  "hold_days": 4,
-  "date": "2026-12-03",
-  "path": [
-   {
-    "day": 0,
-    "ret": 0.0,
-    "date": "2026-11-27"
-   },
-   {
-    "day": 1,
-    "ret": -13.39,
-    "date": "2026-11-30"
-   },
-   {
-    "day": 2,
-    "ret": -16.11,
-    "date": "2026-12-01"
-   },
-   {
-    "day": 3,
-    "ret": -16.32,
-    "date": "2026-12-02"
-   },
-   {
-    "day": 4,
-    "ret": 74.48,
-    "date": "2026-12-03"
-   }
-  ],
-  "quality_score": null,
-  "quality_bucket": null,
-  "correction_of": null,
-  "void_reason": null,
-  "corrected_at": null,
-  "voided": false
- },
- {
-  "sid": "20261118-PSQL-open",
-  "ticker": "PSQL",
-  "market": "US-NASDAQ",
-  "rule": "B-last",
-  "reason": "TP50",
-  "ret_from_entry": 57.41,
-  "ret_ref": 57.41,
-  "buys": 1,
-  "hold_days": 10,
-  "date": "2026-12-03",
-  "path": [
-   {
-    "day": 0,
-    "ret": 0.0,
-    "date": "2026-11-18"
-   },
-   {
-    "day": 1,
-    "ret": -7.41,
-    "date": "2026-11-19"
-   },
-   {
-    "day": 2,
-    "ret": 1.85,
-    "date": "2026-11-20"
-   },
-   {
-    "day": 3,
-    "ret": 14.81,
-    "date": "2026-11-23"
-   },
-   {
-    "day": 4,
-    "ret": 4.01,
-    "date": "2026-11-24"
-   },
-   {
-    "day": 5,
-    "ret": 13.58,
-    "date": "2026-11-25"
-   },
-   {
-    "day": 6,
-    "ret": 17.59,
-    "date": "2026-11-27"
-   },
-   {
-    "day": 7,
-    "ret": 25.62,
-    "date": "2026-11-30"
-   },
-   {
-    "day": 8,
-    "ret": 25.62,
-    "date": "2026-12-01"
-   },
-   {
-    "day": 9,
-    "ret": 39.81,
-    "date": "2026-12-02"
-   },
-   {
-    "day": 10,
-    "ret": 57.41,
-    "date": "2026-12-03"
-   }
-  ],
-  "quality_score": null,
-  "quality_bucket": null,
-  "correction_of": null,
-  "void_reason": null,
-  "corrected_at": null,
-  "voided": false
- },
- {
-  "sid": "20261118-PSQL-open",
-  "ticker": "PSQL",
-  "market": "US-NASDAQ",
-  "rule": "A-last",
-  "reason": "TP50",
-  "ret_from_entry": 57.41,
-  "ret_ref": 57.41,
-  "buys": 1,
-  "hold_days": 10,
-  "date": "2026-12-03",
-  "path": [
-   {
-    "day": 0,
-    "ret": 0.0,
-    "date": "2026-11-18"
-   },
-   {
-    "day": 1,
-    "ret": -7.41,
-    "date": "2026-11-19"
-   },
-   {
-    "day": 2,
-    "ret": 1.85,
-    "date": "2026-11-20"
-   },
-   {
-    "day": 3,
-    "ret": 14.81,
-    "date": "2026-11-23"
-   },
-   {
-    "day": 4,
-    "ret": 4.01,
-    "date": "2026-11-24"
-   },
-   {
-    "day": 5,
-    "ret": 13.58,
-    "date": "2026-11-25"
-   },
-   {
-    "day": 6,
-    "ret": 17.59,
-    "date": "2026-11-27"
-   },
-   {
-    "day": 7,
-    "ret": 25.62,
-    "date": "2026-11-30"
-   },
-   {
-    "day": 8,
-    "ret": 25.62,
-    "date": "2026-12-01"
-   },
-   {
-    "day": 9,
-    "ret": 39.81,
-    "date": "2026-12-02"
-   },
-   {
-    "day": 10,
-    "ret": 57.41,
-    "date": "2026-12-03"
-   }
-  ],
-  "quality_score": null,
-  "quality_bucket": null,
-  "correction_of": null,
-  "void_reason": null,
-  "corrected_at": null,
-  "voided": false
- },
- {
-  "sid": "20261123-IDAI-open",
-  "ticker": "IDAI",
-  "market": "US-NASDAQ",
-  "rule": "B-last",
-  "reason": "TP50",
-  "ret_from_entry": 54.13,
-  "ret_ref": 54.13,
-  "buys": 1,
-  "hold_days": 7,
-  "date": "2026-12-03",
-  "path": [
-   {
-    "day": 0,
-    "ret": 0.0,
-    "date": "2026-11-23"
-   },
-   {
-    "day": 1,
-    "ret": -3.21,
-    "date": "2026-11-24"
-   },
-   {
-    "day": 2,
-    "ret": -9.52,
-    "date": "2026-11-25"
-   },
-   {
-    "day": 3,
-    "ret": -9.0,
-    "date": "2026-11-27"
-   },
-   {
-    "day": 4,
-    "ret": 14.15,
-    "date": "2026-11-30"
-   },
-   {
-    "day": 5,
-    "ret": 16.78,
-    "date": "2026-12-01"
-   },
-   {
-    "day": 6,
-    "ret": 32.04,
-    "date": "2026-12-02"
-   },
-   {
-    "day": 7,
-    "ret": 54.13,
-    "date": "2026-12-03"
-   }
-  ],
-  "quality_score": null,
-  "quality_bucket": null,
-  "correction_of": null,
-  "void_reason": null,
-  "corrected_at": null,
-  "voided": false
- },
- {
-  "sid": "20261102-CCTG-open",
-  "ticker": "CCTG",
-  "market": "US-NASDAQ",
-  "rule": "B-last",
-  "reason": "TP50",
-  "ret_from_entry": 112.98,
-  "ret_ref": 112.98,
-  "buys": 1,
-  "hold_days": 22,
-  "date": "2026-12-03",
-  "path": [
-   {
-    "day": 0,
-    "ret": 0.0,
-    "date": "2026-11-02"
-   },
-   {
-    "day": 1,
-    "ret": 15.22,
-    "date": "2026-11-03"
-   },
-   {
-    "day": 2,
-    "ret": 2.42,
-    "date": "2026-11-04"
-   },
-   {
-    "day": 3,
-    "ret": -4.5,
-    "date": "2026-11-05"
-   },
-   {
-    "day": 4,
-    "ret": 6.92,
-    "date": "2026-11-06"
-   },
-   {
-    "day": 5,
-    "ret": 15.57,
-    "date": "2026-11-09"
-   },
-   {
-    "day": 6,
-    "ret": 14.53,
-    "date": "2026-11-10"
-   },
-   {
-    "day": 7,
-    "ret": 10.73,
-    "date": "2026-11-11"
-   },
-   {
-    "day": 8,
-    "ret": 14.53,
-    "date": "2026-11-12"
-   },
-   {
-    "day": 9,
-    "ret": 12.8,
-    "date": "2026-11-13"
-   },
-   {
-    "day": 10,
-    "ret": 10.73,
-    "date": "2026-11-16"
-   },
-   {
-    "day": 11,
-    "ret": 9.69,
-    "date": "2026-11-17"
-   },
-   {
-    "day": 12,
-    "ret": 4.84,
-    "date": "2026-11-18"
-   },
-   {
-    "day": 13,
-    "ret": 2.42,
-    "date": "2026-11-19"
-   },
-   {
-    "day": 14,
-    "ret": 14.53,
-    "date": "2026-11-20"
-   },
-   {
-    "day": 15,
-    "ret": 3.11,
-    "date": "2026-11-23"
-   },
-   {
-    "day": 16,
-    "ret": -19.55,
-    "date": "2026-11-24"
-   },
-   {
-    "day": 17,
-    "ret": -30.8,
-    "date": "2026-11-25"
-   },
-   {
-    "day": 18,
-    "ret": -18.51,
-    "date": "2026-11-27"
-   },
-   {
-    "day": 19,
-    "ret": 1.21,
-    "date": "2026-11-30"
-   },
-   {
-    "day": 20,
-    "ret": -13.49,
-    "date": "2026-12-01"
-   },
-   {
-    "day": 21,
-    "ret": -13.41,
-    "date": "2026-12-02"
-   },
-   {
-    "day": 22,
-    "ret": 112.98,
-    "date": "2026-12-03"
-   }
-  ],
-  "quality_score": null,
-  "quality_bucket": null,
-  "correction_of": null,
-  "void_reason": null,
-  "corrected_at": null,
-  "voided": false
- },
- {
   "sid": "20261027-376900-open",
   "ticker": "376900",
   "market": "KR",
@@ -2465,6 +2760,56 @@
   "voided": false
  },
  {
+  "sid": "20261126-0053F0-open",
+  "ticker": "0053F0",
+  "market": "KR",
+  "rule": "B-last",
+  "reason": "TP50",
+  "ret_from_entry": 97.92,
+  "ret_ref": 97.92,
+  "buys": 1,
+  "hold_days": 5,
+  "date": "2026-12-03",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-11-26"
+   },
+   {
+    "day": 1,
+    "ret": 11.28,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 2,
+    "ret": 34.38,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 3,
+    "ret": 56.6,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 4,
+    "ret": 81.86,
+    "date": "2026-12-02"
+   },
+   {
+    "day": 5,
+    "ret": 97.92,
+    "date": "2026-12-03"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
   "sid": "20261116-BYAH-open",
   "ticker": "BYAH",
   "market": "US-NASDAQ",
@@ -2534,446 +2879,6 @@
    {
     "day": 11,
     "ret": 59.46,
-    "date": "2026-12-02"
-   }
-  ],
-  "quality_score": null,
-  "quality_bucket": null,
-  "correction_of": null,
-  "void_reason": null,
-  "corrected_at": null,
-  "voided": false
- },
- {
-  "sid": "20261201-BFRG-open",
-  "ticker": "BFRG",
-  "market": "US-NASDAQ",
-  "rule": "B-last",
-  "reason": "TP50",
-  "ret_from_entry": 59.07,
-  "ret_ref": 59.07,
-  "buys": 1,
-  "hold_days": 1,
-  "date": "2026-12-02",
-  "path": [
-   {
-    "day": 0,
-    "ret": 0.0,
-    "date": "2026-12-01"
-   },
-   {
-    "day": 1,
-    "ret": 59.07,
-    "date": "2026-12-02"
-   }
-  ],
-  "quality_score": null,
-  "quality_bucket": null,
-  "correction_of": null,
-  "void_reason": null,
-  "corrected_at": null,
-  "voided": false
- },
- {
-  "sid": "20261201-BFRG-open",
-  "ticker": "BFRG",
-  "market": "US-NASDAQ",
-  "rule": "A-last",
-  "reason": "TP50",
-  "ret_from_entry": 59.07,
-  "ret_ref": 59.07,
-  "buys": 1,
-  "hold_days": 1,
-  "date": "2026-12-02",
-  "path": [
-   {
-    "day": 0,
-    "ret": 0.0,
-    "date": "2026-12-01"
-   },
-   {
-    "day": 1,
-    "ret": 59.07,
-    "date": "2026-12-02"
-   }
-  ],
-  "quality_score": null,
-  "quality_bucket": null,
-  "correction_of": null,
-  "void_reason": null,
-  "corrected_at": null,
-  "voided": false
- },
- {
-  "sid": "20261015-SANA-open",
-  "ticker": "SANA",
-  "market": "US-NASDAQ",
-  "rule": "B-last",
-  "reason": "TP50",
-  "ret_from_entry": 11.11,
-  "ret_ref": 57.14,
-  "buys": 2,
-  "hold_days": 33,
-  "date": "2026-12-02",
-  "path": [
-   {
-    "day": 0,
-    "ret": 0.0,
-    "date": "2026-10-15"
-   },
-   {
-    "day": 1,
-    "ret": -8.28,
-    "date": "2026-10-16"
-   },
-   {
-    "day": 2,
-    "ret": -7.07,
-    "date": "2026-10-19"
-   },
-   {
-    "day": 3,
-    "ret": -4.65,
-    "date": "2026-10-20"
-   },
-   {
-    "day": 4,
-    "ret": -5.05,
-    "date": "2026-10-21"
-   },
-   {
-    "day": 5,
-    "ret": -4.24,
-    "date": "2026-10-22"
-   },
-   {
-    "day": 6,
-    "ret": -5.86,
-    "date": "2026-10-23"
-   },
-   {
-    "day": 7,
-    "ret": -4.65,
-    "date": "2026-10-26"
-   },
-   {
-    "day": 8,
-    "ret": -0.2,
-    "date": "2026-10-27"
-   },
-   {
-    "day": 9,
-    "ret": 6.26,
-    "date": "2026-10-28"
-   },
-   {
-    "day": 10,
-    "ret": 9.9,
-    "date": "2026-10-29"
-   },
-   {
-    "day": 11,
-    "ret": 3.84,
-    "date": "2026-10-30"
-   },
-   {
-    "day": 12,
-    "ret": -3.03,
-    "date": "2026-11-02"
-   },
-   {
-    "day": 13,
-    "ret": -1.41,
-    "date": "2026-11-03"
-   },
-   {
-    "day": 14,
-    "ret": 3.43,
-    "date": "2026-11-04"
-   },
-   {
-    "day": 15,
-    "ret": -5.45,
-    "date": "2026-11-05"
-   },
-   {
-    "day": 16,
-    "ret": -4.24,
-    "date": "2026-11-06"
-   },
-   {
-    "day": 17,
-    "ret": -0.4,
-    "date": "2026-11-09"
-   },
-   {
-    "day": 18,
-    "ret": -1.82,
-    "date": "2026-11-10"
-   },
-   {
-    "day": 19,
-    "ret": -7.47,
-    "date": "2026-11-11"
-   },
-   {
-    "day": 20,
-    "ret": -18.79,
-    "date": "2026-11-12"
-   },
-   {
-    "day": 21,
-    "ret": -18.38,
-    "date": "2026-11-13"
-   },
-   {
-    "day": 22,
-    "ret": -24.04,
-    "date": "2026-11-16"
-   },
-   {
-    "day": 23,
-    "ret": -24.04,
-    "date": "2026-11-17"
-   },
-   {
-    "day": 24,
-    "ret": -25.25,
-    "date": "2026-11-18"
-   },
-   {
-    "day": 25,
-    "ret": -29.7,
-    "date": "2026-11-19"
-   },
-   {
-    "day": 26,
-    "ret": -35.76,
-    "date": "2026-11-20"
-   },
-   {
-    "day": 27,
-    "ret": -29.29,
-    "date": "2026-11-23"
-   },
-   {
-    "day": 28,
-    "ret": -20.0,
-    "date": "2026-11-24"
-   },
-   {
-    "day": 29,
-    "ret": -22.83,
-    "date": "2026-11-25"
-   },
-   {
-    "day": 30,
-    "ret": -20.81,
-    "date": "2026-11-27"
-   },
-   {
-    "day": 31,
-    "ret": -12.73,
-    "date": "2026-11-30"
-   },
-   {
-    "day": 32,
-    "ret": 1.01,
-    "date": "2026-12-01"
-   },
-   {
-    "day": 33,
-    "ret": 11.11,
-    "date": "2026-12-02"
-   }
-  ],
-  "quality_score": null,
-  "quality_bucket": null,
-  "correction_of": null,
-  "void_reason": null,
-  "corrected_at": null,
-  "voided": false
- },
- {
-  "sid": "20261015-SANA-open",
-  "ticker": "SANA",
-  "market": "US-NASDAQ",
-  "rule": "A-last",
-  "reason": "TP50",
-  "ret_from_entry": 11.11,
-  "ret_ref": 57.14,
-  "buys": 2,
-  "hold_days": 33,
-  "date": "2026-12-02",
-  "path": [
-   {
-    "day": 0,
-    "ret": 0.0,
-    "date": "2026-10-15"
-   },
-   {
-    "day": 1,
-    "ret": -8.28,
-    "date": "2026-10-16"
-   },
-   {
-    "day": 2,
-    "ret": -7.07,
-    "date": "2026-10-19"
-   },
-   {
-    "day": 3,
-    "ret": -4.65,
-    "date": "2026-10-20"
-   },
-   {
-    "day": 4,
-    "ret": -5.05,
-    "date": "2026-10-21"
-   },
-   {
-    "day": 5,
-    "ret": -4.24,
-    "date": "2026-10-22"
-   },
-   {
-    "day": 6,
-    "ret": -5.86,
-    "date": "2026-10-23"
-   },
-   {
-    "day": 7,
-    "ret": -4.65,
-    "date": "2026-10-26"
-   },
-   {
-    "day": 8,
-    "ret": -0.2,
-    "date": "2026-10-27"
-   },
-   {
-    "day": 9,
-    "ret": 6.26,
-    "date": "2026-10-28"
-   },
-   {
-    "day": 10,
-    "ret": 9.9,
-    "date": "2026-10-29"
-   },
-   {
-    "day": 11,
-    "ret": 3.84,
-    "date": "2026-10-30"
-   },
-   {
-    "day": 12,
-    "ret": -3.03,
-    "date": "2026-11-02"
-   },
-   {
-    "day": 13,
-    "ret": -1.41,
-    "date": "2026-11-03"
-   },
-   {
-    "day": 14,
-    "ret": 3.43,
-    "date": "2026-11-04"
-   },
-   {
-    "day": 15,
-    "ret": -5.45,
-    "date": "2026-11-05"
-   },
-   {
-    "day": 16,
-    "ret": -4.24,
-    "date": "2026-11-06"
-   },
-   {
-    "day": 17,
-    "ret": -0.4,
-    "date": "2026-11-09"
-   },
-   {
-    "day": 18,
-    "ret": -1.82,
-    "date": "2026-11-10"
-   },
-   {
-    "day": 19,
-    "ret": -7.47,
-    "date": "2026-11-11"
-   },
-   {
-    "day": 20,
-    "ret": -18.79,
-    "date": "2026-11-12"
-   },
-   {
-    "day": 21,
-    "ret": -18.38,
-    "date": "2026-11-13"
-   },
-   {
-    "day": 22,
-    "ret": -24.04,
-    "date": "2026-11-16"
-   },
-   {
-    "day": 23,
-    "ret": -24.04,
-    "date": "2026-11-17"
-   },
-   {
-    "day": 24,
-    "ret": -25.25,
-    "date": "2026-11-18"
-   },
-   {
-    "day": 25,
-    "ret": -29.7,
-    "date": "2026-11-19"
-   },
-   {
-    "day": 26,
-    "ret": -35.76,
-    "date": "2026-11-20"
-   },
-   {
-    "day": 27,
-    "ret": -29.29,
-    "date": "2026-11-23"
-   },
-   {
-    "day": 28,
-    "ret": -20.0,
-    "date": "2026-11-24"
-   },
-   {
-    "day": 29,
-    "ret": -22.83,
-    "date": "2026-11-25"
-   },
-   {
-    "day": 30,
-    "ret": -20.81,
-    "date": "2026-11-27"
-   },
-   {
-    "day": 31,
-    "ret": -12.73,
-    "date": "2026-11-30"
-   },
-   {
-    "day": 32,
-    "ret": 1.01,
-    "date": "2026-12-01"
-   },
-   {
-    "day": 33,
-    "ret": 11.11,
     "date": "2026-12-02"
    }
   ],
@@ -3114,6 +3019,446 @@
    {
     "day": 7,
     "ret": 55.91,
+    "date": "2026-12-02"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
+  "sid": "20261201-BFRG-open",
+  "ticker": "BFRG",
+  "market": "US-NASDAQ",
+  "rule": "B-last",
+  "reason": "TP50",
+  "ret_from_entry": 59.07,
+  "ret_ref": 59.07,
+  "buys": 1,
+  "hold_days": 1,
+  "date": "2026-12-02",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 1,
+    "ret": 59.07,
+    "date": "2026-12-02"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
+  "sid": "20261201-BFRG-open",
+  "ticker": "BFRG",
+  "market": "US-NASDAQ",
+  "rule": "A-last",
+  "reason": "TP50",
+  "ret_from_entry": 59.07,
+  "ret_ref": 59.07,
+  "buys": 1,
+  "hold_days": 1,
+  "date": "2026-12-02",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 1,
+    "ret": 59.07,
+    "date": "2026-12-02"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
+  "sid": "20261015-SANA-open",
+  "ticker": "SANA",
+  "market": "US-NASDAQ",
+  "rule": "B-last",
+  "reason": "TP50",
+  "ret_from_entry": 11.11,
+  "ret_ref": 57.14,
+  "buys": 2,
+  "hold_days": 33,
+  "date": "2026-12-02",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-10-15"
+   },
+   {
+    "day": 1,
+    "ret": -8.28,
+    "date": "2026-10-16"
+   },
+   {
+    "day": 2,
+    "ret": -7.07,
+    "date": "2026-10-19"
+   },
+   {
+    "day": 3,
+    "ret": -4.65,
+    "date": "2026-10-20"
+   },
+   {
+    "day": 4,
+    "ret": -5.05,
+    "date": "2026-10-21"
+   },
+   {
+    "day": 5,
+    "ret": -4.24,
+    "date": "2026-10-22"
+   },
+   {
+    "day": 6,
+    "ret": -5.86,
+    "date": "2026-10-23"
+   },
+   {
+    "day": 7,
+    "ret": -4.65,
+    "date": "2026-10-26"
+   },
+   {
+    "day": 8,
+    "ret": -0.2,
+    "date": "2026-10-27"
+   },
+   {
+    "day": 9,
+    "ret": 6.26,
+    "date": "2026-10-28"
+   },
+   {
+    "day": 10,
+    "ret": 9.9,
+    "date": "2026-10-29"
+   },
+   {
+    "day": 11,
+    "ret": 3.84,
+    "date": "2026-10-30"
+   },
+   {
+    "day": 12,
+    "ret": -3.03,
+    "date": "2026-11-02"
+   },
+   {
+    "day": 13,
+    "ret": -1.41,
+    "date": "2026-11-03"
+   },
+   {
+    "day": 14,
+    "ret": 3.43,
+    "date": "2026-11-04"
+   },
+   {
+    "day": 15,
+    "ret": -5.45,
+    "date": "2026-11-05"
+   },
+   {
+    "day": 16,
+    "ret": -4.24,
+    "date": "2026-11-06"
+   },
+   {
+    "day": 17,
+    "ret": -0.4,
+    "date": "2026-11-09"
+   },
+   {
+    "day": 18,
+    "ret": -1.82,
+    "date": "2026-11-10"
+   },
+   {
+    "day": 19,
+    "ret": -7.47,
+    "date": "2026-11-11"
+   },
+   {
+    "day": 20,
+    "ret": -18.79,
+    "date": "2026-11-12"
+   },
+   {
+    "day": 21,
+    "ret": -18.38,
+    "date": "2026-11-13"
+   },
+   {
+    "day": 22,
+    "ret": -24.04,
+    "date": "2026-11-16"
+   },
+   {
+    "day": 23,
+    "ret": -24.04,
+    "date": "2026-11-17"
+   },
+   {
+    "day": 24,
+    "ret": -25.25,
+    "date": "2026-11-18"
+   },
+   {
+    "day": 25,
+    "ret": -29.7,
+    "date": "2026-11-19"
+   },
+   {
+    "day": 26,
+    "ret": -35.76,
+    "date": "2026-11-20"
+   },
+   {
+    "day": 27,
+    "ret": -29.29,
+    "date": "2026-11-23"
+   },
+   {
+    "day": 28,
+    "ret": -20.0,
+    "date": "2026-11-24"
+   },
+   {
+    "day": 29,
+    "ret": -22.83,
+    "date": "2026-11-25"
+   },
+   {
+    "day": 30,
+    "ret": -20.81,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 31,
+    "ret": -12.73,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 32,
+    "ret": 1.01,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 33,
+    "ret": 11.11,
+    "date": "2026-12-02"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
+  "sid": "20261015-SANA-open",
+  "ticker": "SANA",
+  "market": "US-NASDAQ",
+  "rule": "A-last",
+  "reason": "TP50",
+  "ret_from_entry": 11.11,
+  "ret_ref": 57.14,
+  "buys": 2,
+  "hold_days": 33,
+  "date": "2026-12-02",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-10-15"
+   },
+   {
+    "day": 1,
+    "ret": -8.28,
+    "date": "2026-10-16"
+   },
+   {
+    "day": 2,
+    "ret": -7.07,
+    "date": "2026-10-19"
+   },
+   {
+    "day": 3,
+    "ret": -4.65,
+    "date": "2026-10-20"
+   },
+   {
+    "day": 4,
+    "ret": -5.05,
+    "date": "2026-10-21"
+   },
+   {
+    "day": 5,
+    "ret": -4.24,
+    "date": "2026-10-22"
+   },
+   {
+    "day": 6,
+    "ret": -5.86,
+    "date": "2026-10-23"
+   },
+   {
+    "day": 7,
+    "ret": -4.65,
+    "date": "2026-10-26"
+   },
+   {
+    "day": 8,
+    "ret": -0.2,
+    "date": "2026-10-27"
+   },
+   {
+    "day": 9,
+    "ret": 6.26,
+    "date": "2026-10-28"
+   },
+   {
+    "day": 10,
+    "ret": 9.9,
+    "date": "2026-10-29"
+   },
+   {
+    "day": 11,
+    "ret": 3.84,
+    "date": "2026-10-30"
+   },
+   {
+    "day": 12,
+    "ret": -3.03,
+    "date": "2026-11-02"
+   },
+   {
+    "day": 13,
+    "ret": -1.41,
+    "date": "2026-11-03"
+   },
+   {
+    "day": 14,
+    "ret": 3.43,
+    "date": "2026-11-04"
+   },
+   {
+    "day": 15,
+    "ret": -5.45,
+    "date": "2026-11-05"
+   },
+   {
+    "day": 16,
+    "ret": -4.24,
+    "date": "2026-11-06"
+   },
+   {
+    "day": 17,
+    "ret": -0.4,
+    "date": "2026-11-09"
+   },
+   {
+    "day": 18,
+    "ret": -1.82,
+    "date": "2026-11-10"
+   },
+   {
+    "day": 19,
+    "ret": -7.47,
+    "date": "2026-11-11"
+   },
+   {
+    "day": 20,
+    "ret": -18.79,
+    "date": "2026-11-12"
+   },
+   {
+    "day": 21,
+    "ret": -18.38,
+    "date": "2026-11-13"
+   },
+   {
+    "day": 22,
+    "ret": -24.04,
+    "date": "2026-11-16"
+   },
+   {
+    "day": 23,
+    "ret": -24.04,
+    "date": "2026-11-17"
+   },
+   {
+    "day": 24,
+    "ret": -25.25,
+    "date": "2026-11-18"
+   },
+   {
+    "day": 25,
+    "ret": -29.7,
+    "date": "2026-11-19"
+   },
+   {
+    "day": 26,
+    "ret": -35.76,
+    "date": "2026-11-20"
+   },
+   {
+    "day": 27,
+    "ret": -29.29,
+    "date": "2026-11-23"
+   },
+   {
+    "day": 28,
+    "ret": -20.0,
+    "date": "2026-11-24"
+   },
+   {
+    "day": 29,
+    "ret": -22.83,
+    "date": "2026-11-25"
+   },
+   {
+    "day": 30,
+    "ret": -20.81,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 31,
+    "ret": -12.73,
+    "date": "2026-11-30"
+   },
+   {
+    "day": 32,
+    "ret": 1.01,
+    "date": "2026-12-01"
+   },
+   {
+    "day": 33,
+    "ret": 11.11,
     "date": "2026-12-02"
    }
   ],
@@ -3755,6 +4100,286 @@
   "voided": false
  },
  {
+  "sid": "20260917-TLSA-open",
+  "ticker": "TLSA",
+  "market": "US-NASDAQ",
+  "rule": "B-last",
+  "reason": "TP50",
+  "ret_from_entry": 12.37,
+  "ret_ref": 57.97,
+  "buys": 2,
+  "hold_days": 51,
+  "date": "2026-11-30",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-09-17"
+   },
+   {
+    "day": 1,
+    "ret": -6.19,
+    "date": "2026-09-18"
+   },
+   {
+    "day": 2,
+    "ret": -7.22,
+    "date": "2026-09-21"
+   },
+   {
+    "day": 3,
+    "ret": -8.25,
+    "date": "2026-09-22"
+   },
+   {
+    "day": 4,
+    "ret": 8.25,
+    "date": "2026-09-23"
+   },
+   {
+    "day": 5,
+    "ret": 7.22,
+    "date": "2026-09-24"
+   },
+   {
+    "day": 6,
+    "ret": 4.12,
+    "date": "2026-09-25"
+   },
+   {
+    "day": 7,
+    "ret": 1.03,
+    "date": "2026-09-28"
+   },
+   {
+    "day": 8,
+    "ret": -2.06,
+    "date": "2026-09-29"
+   },
+   {
+    "day": 9,
+    "ret": 14.43,
+    "date": "2026-09-30"
+   },
+   {
+    "day": 10,
+    "ret": 17.53,
+    "date": "2026-10-01"
+   },
+   {
+    "day": 11,
+    "ret": 15.46,
+    "date": "2026-10-02"
+   },
+   {
+    "day": 12,
+    "ret": 10.31,
+    "date": "2026-10-05"
+   },
+   {
+    "day": 13,
+    "ret": 14.43,
+    "date": "2026-10-06"
+   },
+   {
+    "day": 14,
+    "ret": 13.4,
+    "date": "2026-10-07"
+   },
+   {
+    "day": 15,
+    "ret": 16.49,
+    "date": "2026-10-08"
+   },
+   {
+    "day": 16,
+    "ret": 22.68,
+    "date": "2026-10-09"
+   },
+   {
+    "day": 17,
+    "ret": 12.37,
+    "date": "2026-10-12"
+   },
+   {
+    "day": 18,
+    "ret": 12.37,
+    "date": "2026-10-13"
+   },
+   {
+    "day": 19,
+    "ret": 8.25,
+    "date": "2026-10-14"
+   },
+   {
+    "day": 20,
+    "ret": 8.25,
+    "date": "2026-10-15"
+   },
+   {
+    "day": 21,
+    "ret": 8.25,
+    "date": "2026-10-16"
+   },
+   {
+    "day": 22,
+    "ret": 4.12,
+    "date": "2026-10-19"
+   },
+   {
+    "day": 23,
+    "ret": 4.12,
+    "date": "2026-10-20"
+   },
+   {
+    "day": 24,
+    "ret": 4.12,
+    "date": "2026-10-21"
+   },
+   {
+    "day": 25,
+    "ret": 3.09,
+    "date": "2026-10-22"
+   },
+   {
+    "day": 26,
+    "ret": -2.06,
+    "date": "2026-10-23"
+   },
+   {
+    "day": 27,
+    "ret": -9.28,
+    "date": "2026-10-26"
+   },
+   {
+    "day": 28,
+    "ret": -10.31,
+    "date": "2026-10-27"
+   },
+   {
+    "day": 29,
+    "ret": -2.06,
+    "date": "2026-10-28"
+   },
+   {
+    "day": 30,
+    "ret": -7.22,
+    "date": "2026-10-29"
+   },
+   {
+    "day": 31,
+    "ret": -17.53,
+    "date": "2026-10-30"
+   },
+   {
+    "day": 32,
+    "ret": -30.93,
+    "date": "2026-11-02"
+   },
+   {
+    "day": 33,
+    "ret": -28.87,
+    "date": "2026-11-03"
+   },
+   {
+    "day": 34,
+    "ret": -34.02,
+    "date": "2026-11-04"
+   },
+   {
+    "day": 35,
+    "ret": -36.08,
+    "date": "2026-11-05"
+   },
+   {
+    "day": 36,
+    "ret": -28.87,
+    "date": "2026-11-06"
+   },
+   {
+    "day": 37,
+    "ret": -30.93,
+    "date": "2026-11-09"
+   },
+   {
+    "day": 38,
+    "ret": -37.11,
+    "date": "2026-11-10"
+   },
+   {
+    "day": 39,
+    "ret": -36.08,
+    "date": "2026-11-11"
+   },
+   {
+    "day": 40,
+    "ret": -37.11,
+    "date": "2026-11-12"
+   },
+   {
+    "day": 41,
+    "ret": -41.24,
+    "date": "2026-11-13"
+   },
+   {
+    "day": 42,
+    "ret": -40.21,
+    "date": "2026-11-16"
+   },
+   {
+    "day": 43,
+    "ret": -32.99,
+    "date": "2026-11-17"
+   },
+   {
+    "day": 44,
+    "ret": -16.49,
+    "date": "2026-11-18"
+   },
+   {
+    "day": 45,
+    "ret": -29.9,
+    "date": "2026-11-19"
+   },
+   {
+    "day": 46,
+    "ret": -36.08,
+    "date": "2026-11-20"
+   },
+   {
+    "day": 47,
+    "ret": -30.93,
+    "date": "2026-11-23"
+   },
+   {
+    "day": 48,
+    "ret": -27.84,
+    "date": "2026-11-24"
+   },
+   {
+    "day": 49,
+    "ret": -28.87,
+    "date": "2026-11-25"
+   },
+   {
+    "day": 50,
+    "ret": -18.56,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 51,
+    "ret": 12.37,
+    "date": "2026-11-30"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
   "sid": "20261109-TRAW-open",
   "ticker": "TRAW",
   "market": "US-NASDAQ",
@@ -4518,286 +5143,6 @@
   "sid": "20260917-TLSA-open",
   "ticker": "TLSA",
   "market": "US-NASDAQ",
-  "rule": "B-last",
-  "reason": "TP50",
-  "ret_from_entry": 12.37,
-  "ret_ref": 57.97,
-  "buys": 2,
-  "hold_days": 51,
-  "date": "2026-11-30",
-  "path": [
-   {
-    "day": 0,
-    "ret": 0.0,
-    "date": "2026-09-17"
-   },
-   {
-    "day": 1,
-    "ret": -6.19,
-    "date": "2026-09-18"
-   },
-   {
-    "day": 2,
-    "ret": -7.22,
-    "date": "2026-09-21"
-   },
-   {
-    "day": 3,
-    "ret": -8.25,
-    "date": "2026-09-22"
-   },
-   {
-    "day": 4,
-    "ret": 8.25,
-    "date": "2026-09-23"
-   },
-   {
-    "day": 5,
-    "ret": 7.22,
-    "date": "2026-09-24"
-   },
-   {
-    "day": 6,
-    "ret": 4.12,
-    "date": "2026-09-25"
-   },
-   {
-    "day": 7,
-    "ret": 1.03,
-    "date": "2026-09-28"
-   },
-   {
-    "day": 8,
-    "ret": -2.06,
-    "date": "2026-09-29"
-   },
-   {
-    "day": 9,
-    "ret": 14.43,
-    "date": "2026-09-30"
-   },
-   {
-    "day": 10,
-    "ret": 17.53,
-    "date": "2026-10-01"
-   },
-   {
-    "day": 11,
-    "ret": 15.46,
-    "date": "2026-10-02"
-   },
-   {
-    "day": 12,
-    "ret": 10.31,
-    "date": "2026-10-05"
-   },
-   {
-    "day": 13,
-    "ret": 14.43,
-    "date": "2026-10-06"
-   },
-   {
-    "day": 14,
-    "ret": 13.4,
-    "date": "2026-10-07"
-   },
-   {
-    "day": 15,
-    "ret": 16.49,
-    "date": "2026-10-08"
-   },
-   {
-    "day": 16,
-    "ret": 22.68,
-    "date": "2026-10-09"
-   },
-   {
-    "day": 17,
-    "ret": 12.37,
-    "date": "2026-10-12"
-   },
-   {
-    "day": 18,
-    "ret": 12.37,
-    "date": "2026-10-13"
-   },
-   {
-    "day": 19,
-    "ret": 8.25,
-    "date": "2026-10-14"
-   },
-   {
-    "day": 20,
-    "ret": 8.25,
-    "date": "2026-10-15"
-   },
-   {
-    "day": 21,
-    "ret": 8.25,
-    "date": "2026-10-16"
-   },
-   {
-    "day": 22,
-    "ret": 4.12,
-    "date": "2026-10-19"
-   },
-   {
-    "day": 23,
-    "ret": 4.12,
-    "date": "2026-10-20"
-   },
-   {
-    "day": 24,
-    "ret": 4.12,
-    "date": "2026-10-21"
-   },
-   {
-    "day": 25,
-    "ret": 3.09,
-    "date": "2026-10-22"
-   },
-   {
-    "day": 26,
-    "ret": -2.06,
-    "date": "2026-10-23"
-   },
-   {
-    "day": 27,
-    "ret": -9.28,
-    "date": "2026-10-26"
-   },
-   {
-    "day": 28,
-    "ret": -10.31,
-    "date": "2026-10-27"
-   },
-   {
-    "day": 29,
-    "ret": -2.06,
-    "date": "2026-10-28"
-   },
-   {
-    "day": 30,
-    "ret": -7.22,
-    "date": "2026-10-29"
-   },
-   {
-    "day": 31,
-    "ret": -17.53,
-    "date": "2026-10-30"
-   },
-   {
-    "day": 32,
-    "ret": -30.93,
-    "date": "2026-11-02"
-   },
-   {
-    "day": 33,
-    "ret": -28.87,
-    "date": "2026-11-03"
-   },
-   {
-    "day": 34,
-    "ret": -34.02,
-    "date": "2026-11-04"
-   },
-   {
-    "day": 35,
-    "ret": -36.08,
-    "date": "2026-11-05"
-   },
-   {
-    "day": 36,
-    "ret": -28.87,
-    "date": "2026-11-06"
-   },
-   {
-    "day": 37,
-    "ret": -30.93,
-    "date": "2026-11-09"
-   },
-   {
-    "day": 38,
-    "ret": -37.11,
-    "date": "2026-11-10"
-   },
-   {
-    "day": 39,
-    "ret": -36.08,
-    "date": "2026-11-11"
-   },
-   {
-    "day": 40,
-    "ret": -37.11,
-    "date": "2026-11-12"
-   },
-   {
-    "day": 41,
-    "ret": -41.24,
-    "date": "2026-11-13"
-   },
-   {
-    "day": 42,
-    "ret": -40.21,
-    "date": "2026-11-16"
-   },
-   {
-    "day": 43,
-    "ret": -32.99,
-    "date": "2026-11-17"
-   },
-   {
-    "day": 44,
-    "ret": -16.49,
-    "date": "2026-11-18"
-   },
-   {
-    "day": 45,
-    "ret": -29.9,
-    "date": "2026-11-19"
-   },
-   {
-    "day": 46,
-    "ret": -36.08,
-    "date": "2026-11-20"
-   },
-   {
-    "day": 47,
-    "ret": -30.93,
-    "date": "2026-11-23"
-   },
-   {
-    "day": 48,
-    "ret": -27.84,
-    "date": "2026-11-24"
-   },
-   {
-    "day": 49,
-    "ret": -28.87,
-    "date": "2026-11-25"
-   },
-   {
-    "day": 50,
-    "ret": -18.56,
-    "date": "2026-11-27"
-   },
-   {
-    "day": 51,
-    "ret": 12.37,
-    "date": "2026-11-30"
-   }
-  ],
-  "quality_score": null,
-  "quality_bucket": null,
-  "correction_of": null,
-  "void_reason": null,
-  "corrected_at": null,
-  "voided": false
- },
- {
-  "sid": "20260917-TLSA-open",
-  "ticker": "TLSA",
-  "market": "US-NASDAQ",
   "rule": "A-last",
   "reason": "TP50",
   "ret_from_entry": 12.37,
@@ -5065,121 +5410,6 @@
     "day": 51,
     "ret": 12.37,
     "date": "2026-11-30"
-   }
-  ],
-  "quality_score": null,
-  "quality_bucket": null,
-  "correction_of": null,
-  "void_reason": null,
-  "corrected_at": null,
-  "voided": false
- },
- {
-  "sid": "20261111-SSVUSDT-open",
-  "ticker": "SSVUSDT",
-  "market": "ALT",
-  "rule": "A-last",
-  "reason": "TP50_추세꺾임",
-  "ret_from_entry": 15.6,
-  "ret_ref": 51.01,
-  "buys": 2,
-  "hold_days": 18,
-  "date": "2026-11-29",
-  "path": [
-   {
-    "day": 0,
-    "ret": 0.0,
-    "date": "2026-11-11"
-   },
-   {
-    "day": 1,
-    "ret": 1.83,
-    "date": "2026-11-12"
-   },
-   {
-    "day": 2,
-    "ret": -3.37,
-    "date": "2026-11-13"
-   },
-   {
-    "day": 3,
-    "ret": -11.31,
-    "date": "2026-11-14"
-   },
-   {
-    "day": 4,
-    "ret": -8.62,
-    "date": "2026-11-15"
-   },
-   {
-    "day": 5,
-    "ret": -9.87,
-    "date": "2026-11-16"
-   },
-   {
-    "day": 6,
-    "ret": -8.67,
-    "date": "2026-11-17"
-   },
-   {
-    "day": 7,
-    "ret": -11.65,
-    "date": "2026-11-18"
-   },
-   {
-    "day": 8,
-    "ret": -15.5,
-    "date": "2026-11-19"
-   },
-   {
-    "day": 9,
-    "ret": -22.44,
-    "date": "2026-11-20"
-   },
-   {
-    "day": 10,
-    "ret": -23.93,
-    "date": "2026-11-21"
-   },
-   {
-    "day": 11,
-    "ret": -24.65,
-    "date": "2026-11-22"
-   },
-   {
-    "day": 12,
-    "ret": -23.45,
-    "date": "2026-11-23"
-   },
-   {
-    "day": 13,
-    "ret": -25.76,
-    "date": "2026-11-24"
-   },
-   {
-    "day": 14,
-    "ret": 11.6,
-    "date": "2026-11-25"
-   },
-   {
-    "day": 15,
-    "ret": 30.96,
-    "date": "2026-11-26"
-   },
-   {
-    "day": 16,
-    "ret": 30.81,
-    "date": "2026-11-27"
-   },
-   {
-    "day": 17,
-    "ret": 25.47,
-    "date": "2026-11-28"
-   },
-   {
-    "day": 18,
-    "ret": 15.6,
-    "date": "2026-11-29"
    }
   ],
   "quality_score": null,
@@ -5684,6 +5914,121 @@
   ],
   "quality_score": 74,
   "quality_bucket": "70-79",
+  "correction_of": null,
+  "void_reason": null,
+  "corrected_at": null,
+  "voided": false
+ },
+ {
+  "sid": "20261111-SSVUSDT-open",
+  "ticker": "SSVUSDT",
+  "market": "ALT",
+  "rule": "A-last",
+  "reason": "TP50_추세꺾임",
+  "ret_from_entry": 15.6,
+  "ret_ref": 51.01,
+  "buys": 2,
+  "hold_days": 18,
+  "date": "2026-11-29",
+  "path": [
+   {
+    "day": 0,
+    "ret": 0.0,
+    "date": "2026-11-11"
+   },
+   {
+    "day": 1,
+    "ret": 1.83,
+    "date": "2026-11-12"
+   },
+   {
+    "day": 2,
+    "ret": -3.37,
+    "date": "2026-11-13"
+   },
+   {
+    "day": 3,
+    "ret": -11.31,
+    "date": "2026-11-14"
+   },
+   {
+    "day": 4,
+    "ret": -8.62,
+    "date": "2026-11-15"
+   },
+   {
+    "day": 5,
+    "ret": -9.87,
+    "date": "2026-11-16"
+   },
+   {
+    "day": 6,
+    "ret": -8.67,
+    "date": "2026-11-17"
+   },
+   {
+    "day": 7,
+    "ret": -11.65,
+    "date": "2026-11-18"
+   },
+   {
+    "day": 8,
+    "ret": -15.5,
+    "date": "2026-11-19"
+   },
+   {
+    "day": 9,
+    "ret": -22.44,
+    "date": "2026-11-20"
+   },
+   {
+    "day": 10,
+    "ret": -23.93,
+    "date": "2026-11-21"
+   },
+   {
+    "day": 11,
+    "ret": -24.65,
+    "date": "2026-11-22"
+   },
+   {
+    "day": 12,
+    "ret": -23.45,
+    "date": "2026-11-23"
+   },
+   {
+    "day": 13,
+    "ret": -25.76,
+    "date": "2026-11-24"
+   },
+   {
+    "day": 14,
+    "ret": 11.6,
+    "date": "2026-11-25"
+   },
+   {
+    "day": 15,
+    "ret": 30.96,
+    "date": "2026-11-26"
+   },
+   {
+    "day": 16,
+    "ret": 30.81,
+    "date": "2026-11-27"
+   },
+   {
+    "day": 17,
+    "ret": 25.47,
+    "date": "2026-11-28"
+   },
+   {
+    "day": 18,
+    "ret": 15.6,
+    "date": "2026-11-29"
+   }
+  ],
+  "quality_score": null,
+  "quality_bucket": null,
   "correction_of": null,
   "void_reason": null,
   "corrected_at": null,
@@ -8148,7 +8493,7 @@
   "sid": "20251124-OPUSDT-0381",
   "ticker": "OPUSDT",
   "market": "ALT",
-  "rule": "B-last",
+  "rule": "A-last",
   "reason": "만기손절",
   "ret_from_entry": -80.56,
   "ret_ref": -34.9,
@@ -8648,7 +8993,7 @@
   "sid": "20251124-OPUSDT-0381",
   "ticker": "OPUSDT",
   "market": "ALT",
-  "rule": "A-last",
+  "rule": "B-last",
   "reason": "만기손절",
   "ret_from_entry": -80.56,
   "ret_ref": -34.9,
@@ -9438,7 +9783,7 @@
   "sid": "20251118-ADAUSDT-0060",
   "ticker": "ADAUSDT",
   "market": "MAJOR",
-  "rule": "A-last",
+  "rule": "B-last",
   "reason": "만기손절",
   "ret_from_entry": -70.78,
   "ret_ref": -16.94,
@@ -9938,7 +10283,7 @@
   "sid": "20251118-ADAUSDT-0060",
   "ticker": "ADAUSDT",
   "market": "MAJOR",
-  "rule": "B-last",
+  "rule": "A-last",
   "reason": "만기손절",
   "ret_from_entry": -70.78,
   "ret_ref": -16.94,
@@ -11068,7 +11413,7 @@
   "sid": "20251107-LAYERUSDT-0368",
   "ticker": "LAYERUSDT",
   "market": "ALT",
-  "rule": "A-last",
+  "rule": "B-last",
   "reason": "만기손절",
   "ret_from_entry": -78.04,
   "ret_ref": -23.16,
@@ -11568,7 +11913,7 @@
   "sid": "20251107-LAYERUSDT-0368",
   "ticker": "LAYERUSDT",
   "market": "ALT",
-  "rule": "B-last",
+  "rule": "A-last",
   "reason": "만기손절",
   "ret_from_entry": -78.04,
   "ret_ref": -23.16,
@@ -14238,7 +14583,7 @@
   "sid": "20261002-026910-open",
   "ticker": "026910",
   "market": "KR",
-  "rule": "A-last",
+  "rule": "B-last",
   "reason": "TP50",
   "ret_from_entry": 50.12,
   "ret_ref": 50.12,
@@ -14328,7 +14673,7 @@
   "sid": "20261002-026910-open",
   "ticker": "026910",
   "market": "KR",
-  "rule": "B-last",
+  "rule": "A-last",
   "reason": "TP50",
   "ret_from_entry": 50.12,
   "ret_ref": 50.12,
