@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T20:22:21.259330+00:00",
- "new_entries_observed": 817,
- "latest_entry_date": "2026-12-06",
+ "generated_at": "2026-12-08T07:18:43.618009+00:00",
+ "new_entries_observed": 820,
+ "latest_entry_date": "2026-12-07",
  "market_health": [
   {
    "market": "ALT",
@@ -29,14 +29,14 @@
   },
   {
    "market": "US-NASDAQ",
-   "latest_price_date": "2026-12-04",
+   "latest_price_date": "2026-12-07",
    "oldest_open_price_date": "2026-09-16",
    "open_missing_date": 0
   },
   {
    "market": "US-SP500",
-   "latest_price_date": "2026-12-04",
-   "oldest_open_price_date": "2026-12-04",
+   "latest_price_date": "2026-12-07",
+   "oldest_open_price_date": "2026-12-07",
    "open_missing_date": 0
   }
  ],
@@ -44,7 +44,7 @@
   "FORWARD": "2026-07-12",
   "COIN": "2026-12-07",
   "KR": "2026-12-08",
-  "US": "2026-12-07"
+  "US": "2026-12-08"
  },
  "forward_days": 151,
  "markets_tracked": [
@@ -53,36 +53,36 @@
   "KR",
   "US"
  ],
- "n_signals_tracked": 1860,
- "n_covered": 1792,
- "n_closed_total": 171,
+ "n_signals_tracked": 1863,
+ "n_covered": 1795,
+ "n_closed_total": 172,
  "n_voided": 1,
  "live": {
-  "n_tracked": 785,
-  "n_with_ret": 782,
-  "avg_ret": -8.57,
-  "positive_ratio": 36.8,
+  "n_tracked": 788,
+  "n_with_ret": 785,
+  "avg_ret": -9.68,
+  "positive_ratio": 35.4,
   "latest_close_date": "2026-12-07",
-  "latest_close_n": 4,
-  "updated_at": "2026-12-07T07:56:53.451645+00:00",
+  "latest_close_n": 5,
+  "updated_at": "2026-12-08T07:17:20.150402+00:00",
   "breakdown": {
-   "holding_covered": 785,
+   "holding_covered": 788,
    "closed_backtest": 347,
-   "covered_total": 1792,
-   "active_total": 1860
+   "covered_total": 1795,
+   "active_total": 1863
   },
   "markets_last": {
    "FORWARD": "2026-07-12",
    "COIN": "2026-12-07",
    "KR": "2026-12-08",
-   "US": "2026-12-07"
+   "US": "2026-12-08"
   }
  },
  "genesis_date": "2026-07-11",
  "latest_date": "2026-12-08",
- "latest_hash": "cc0c909ceb7d88d0c93b27c3d89163b9c4968532c31b86f11a3bfed403915d85",
+ "latest_hash": "68fa8e14015544af31dfbffcbb8c9c6cf3b327806af6b2a96ad0541893ea90aa",
  "alast_status_counts": {
-  "보유중": 785,
+  "보유중": 788,
   "검증불가(관측공백)": 571,
   "청산완료(백테스트)": 347,
   "검증불가(스케일)": 90,
@@ -92,10 +92,10 @@
   "TP50_추세꺾임": 1
  },
  "blast_status_counts": {
-  "보유중": 770,
+  "보유중": 772,
   "검증불가(관측공백)": 552,
   "청산완료(백테스트)": 347,
-  "TP50": 94,
+  "TP50": 95,
   "검증불가(스케일)": 90,
   "만기손절": 7
  },
@@ -114,19 +114,19 @@
    }
   },
   "B-last": {
-   "n": 103,
-   "avg_ret": 31.94,
-   "win_rate": 75.7,
+   "n": 104,
+   "avg_ret": 32.26,
+   "win_rate": 76.0,
    "best": 425.67,
    "worst": -95.45,
    "reasons": {
-    "TP50": 95,
+    "TP50": 96,
     "만기손절": 8
    }
   },
   "asymmetry": {
-   "b_closed_a_holding": 15,
-   "note": "B-last가 청산한 신호 중 15건은 A-last 기준 보유중(더 높은 문턱=TP100 대기 등) — 청산 완료분만의 비교는 초기 단계에서 비대칭적입니다."
+   "b_closed_a_holding": 16,
+   "note": "B-last가 청산한 신호 중 16건은 A-last 기준 보유중(더 높은 문턱=TP100 대기 등) — 청산 완료분만의 비교는 초기 단계에서 비대칭적입니다."
   }
  },
  "source": "supabase",
@@ -154,20 +154,6 @@
    "source": "latest_run_report"
   },
   {
-   "market": "US",
-   "date": "2026-12-07",
-   "data_asof": "2026-12-04",
-   "status": "partial",
-   "failed_prices": 20,
-   "discovery": {
-    "scanned": 4298,
-    "new_candidates": 0,
-    "failed": 111
-   },
-   "observed_at": "2026-12-07T02:28:39.703014+00:00",
-   "source": "latest_run_report"
-  },
-  {
    "market": "KR",
    "date": "2026-12-08",
    "data_asof": "2026-12-07",
@@ -179,6 +165,20 @@
     "failed": 0
    },
    "observed_at": "2026-12-07T20:11:05.050122+00:00",
+   "source": "latest_run_report"
+  },
+  {
+   "market": "US",
+   "date": "2026-12-08",
+   "data_asof": "2026-12-07",
+   "status": "partial",
+   "failed_prices": 21,
+   "discovery": {
+    "scanned": 4298,
+    "new_candidates": 3,
+    "failed": 125
+   },
+   "observed_at": "2026-12-08T07:05:09.306180+00:00",
    "source": "latest_run_report"
   }
  ]
