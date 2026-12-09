@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T19:12:10.102482+00:00",
- "new_entries_observed": 833,
+ "generated_at": "2026-12-09T05:53:54.803287+00:00",
+ "new_entries_observed": 835,
  "latest_entry_date": "2026-12-08",
  "market_health": [
   {
@@ -29,14 +29,14 @@
   },
   {
    "market": "US-NASDAQ",
-   "latest_price_date": "2026-12-07",
+   "latest_price_date": "2026-12-08",
    "oldest_open_price_date": "2026-09-16",
    "open_missing_date": 0
   },
   {
    "market": "US-SP500",
-   "latest_price_date": "2026-12-07",
-   "oldest_open_price_date": "2026-12-07",
+   "latest_price_date": "2026-12-08",
+   "oldest_open_price_date": "2026-12-08",
    "open_missing_date": 0
   }
  ],
@@ -44,7 +44,7 @@
   "FORWARD": "2026-07-12",
   "COIN": "2026-12-08",
   "KR": "2026-12-09",
-  "US": "2026-12-08"
+  "US": "2026-12-09"
  },
  "forward_days": 152,
  "markets_tracked": [
@@ -53,74 +53,74 @@
   "KR",
   "US"
  ],
- "n_signals_tracked": 1876,
- "n_covered": 1808,
- "n_closed_total": 172,
+ "n_signals_tracked": 1878,
+ "n_covered": 1810,
+ "n_closed_total": 174,
  "n_voided": 1,
  "live": {
-  "n_tracked": 801,
-  "n_with_ret": 798,
-  "avg_ret": -8.88,
-  "positive_ratio": 37.3,
-  "latest_close_date": "2026-12-07",
-  "latest_close_n": 5,
-  "updated_at": "2026-12-08T19:11:24.321587+00:00",
+  "n_tracked": 802,
+  "n_with_ret": 799,
+  "avg_ret": -9.7,
+  "positive_ratio": 37.2,
+  "latest_close_date": "2026-12-08",
+  "latest_close_n": 2,
+  "updated_at": "2026-12-09T05:52:23.152673+00:00",
   "breakdown": {
-   "holding_covered": 801,
+   "holding_covered": 802,
    "closed_backtest": 347,
-   "covered_total": 1808,
-   "active_total": 1876
+   "covered_total": 1810,
+   "active_total": 1878
   },
   "markets_last": {
    "FORWARD": "2026-07-12",
    "COIN": "2026-12-08",
    "KR": "2026-12-09",
-   "US": "2026-12-08"
+   "US": "2026-12-09"
   }
  },
  "genesis_date": "2026-07-11",
  "latest_date": "2026-12-09",
- "latest_hash": "2d85f844ea18826009d85ba27681dfb2a9baa2456e34a60be7922bc2d038f38e",
+ "latest_hash": "4cd152265419c3edfb4496356c79d4423988ec99b518459fb419def21af1fd09",
  "alast_status_counts": {
-  "보유중": 801,
+  "보유중": 802,
   "검증불가(관측공백)": 571,
   "청산완료(백테스트)": 347,
   "검증불가(스케일)": 90,
-  "TP50": 48,
+  "TP50": 49,
   "TP100": 9,
   "만기손절": 9,
   "TP50_추세꺾임": 1
  },
  "blast_status_counts": {
-  "보유중": 785,
+  "보유중": 786,
   "검증불가(관측공백)": 552,
   "청산완료(백테스트)": 347,
-  "TP50": 95,
+  "TP50": 96,
   "검증불가(스케일)": 90,
   "만기손절": 7
  },
  "rule_compare": {
   "A-last": {
-   "n": 68,
-   "avg_ret": 19.02,
-   "win_rate": 64.7,
+   "n": 69,
+   "avg_ret": 19.1,
+   "win_rate": 65.2,
    "best": 114.9,
    "worst": -95.45,
    "reasons": {
-    "TP50": 48,
+    "TP50": 49,
     "만기손절": 10,
     "TP100": 9,
     "TP50_추세꺾임": 1
    }
   },
   "B-last": {
-   "n": 104,
-   "avg_ret": 32.26,
-   "win_rate": 76.0,
+   "n": 105,
+   "avg_ret": 32.18,
+   "win_rate": 76.2,
    "best": 425.67,
    "worst": -95.45,
    "reasons": {
-    "TP50": 96,
+    "TP50": 97,
     "만기손절": 8
    }
   },
@@ -154,20 +154,6 @@
    "source": "latest_run_report"
   },
   {
-   "market": "US",
-   "date": "2026-12-08",
-   "data_asof": "2026-12-07",
-   "status": "partial",
-   "failed_prices": 21,
-   "discovery": {
-    "scanned": 4298,
-    "new_candidates": 3,
-    "failed": 125
-   },
-   "observed_at": "2026-12-08T07:05:09.306180+00:00",
-   "source": "latest_run_report"
-  },
-  {
    "market": "KR",
    "date": "2026-12-09",
    "data_asof": "2026-12-08",
@@ -179,6 +165,20 @@
     "failed": 0
    },
    "observed_at": "2026-12-08T19:01:23.845072+00:00",
+   "source": "latest_run_report"
+  },
+  {
+   "market": "US",
+   "date": "2026-12-09",
+   "data_asof": "2026-12-08",
+   "status": "partial",
+   "failed_prices": 20,
+   "discovery": {
+    "scanned": 4295,
+    "new_candidates": 2,
+    "failed": 118
+   },
+   "observed_at": "2026-12-09T05:38:46.234464+00:00",
    "source": "latest_run_report"
   }
  ]
