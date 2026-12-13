@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:16:55.803882+00:00",
+ "generated_at": "2026-12-13T22:18:31.384034+00:00",
  "new_entries_observed": 856,
  "latest_entry_date": "2026-12-12",
  "market_health": [
@@ -43,10 +43,10 @@
  "markets_last": {
   "FORWARD": "2026-07-12",
   "COIN": "2026-12-13",
-  "KR": "2026-12-13",
+  "KR": "2026-12-14",
   "US": "2026-12-13"
  },
- "forward_days": 156,
+ "forward_days": 157,
  "markets_tracked": [
   "COIN",
   "FORWARD",
@@ -74,13 +74,13 @@
   "markets_last": {
    "FORWARD": "2026-07-12",
    "COIN": "2026-12-13",
-   "KR": "2026-12-13",
+   "KR": "2026-12-14",
    "US": "2026-12-13"
   }
  },
  "genesis_date": "2026-07-11",
- "latest_date": "2026-12-13",
- "latest_hash": "b54efe3c8f8dff8700955c3cf2af0ecd1931774a0858b0e73d28e4a38492b76b",
+ "latest_date": "2026-12-14",
+ "latest_hash": "991208c1c440a1eae53925fc8a148f50d88d0aaa4017a99a2157011608bd3b4e",
  "alast_status_counts": {
   "보유중": 818,
   "검증불가(관측공백)": 571,
@@ -154,20 +154,6 @@
    "source": "latest_run_report"
   },
   {
-   "market": "KR",
-   "date": "2026-12-13",
-   "data_asof": "2026-12-11",
-   "status": "partial",
-   "failed_prices": 5,
-   "discovery": {
-    "scanned": 2770,
-    "new_candidates": 0,
-    "failed": 0
-   },
-   "observed_at": "2026-12-12T22:42:24.603944+00:00",
-   "source": "latest_run_report"
-  },
-  {
    "market": "US",
    "date": "2026-12-13",
    "data_asof": "2026-12-11",
@@ -179,6 +165,20 @@
     "failed": 117
    },
    "observed_at": "2026-12-13T09:04:32.488045+00:00",
+   "source": "latest_run_report"
+  },
+  {
+   "market": "KR",
+   "date": "2026-12-14",
+   "data_asof": "2026-12-11",
+   "status": "partial",
+   "failed_prices": 5,
+   "discovery": {
+    "scanned": 2770,
+    "new_candidates": 0,
+    "failed": 0
+   },
+   "observed_at": "2026-12-13T22:13:12.442567+00:00",
    "source": "latest_run_report"
   }
  ]
