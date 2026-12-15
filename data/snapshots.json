@@ -7871,6 +7871,25 @@
  },
  {
   "date": "2026-12-16",
+  "market": "COIN",
+  "prev_hash": "cbba97d936928aa3773a3abf32ba914f7ce742f7cbdc3f5988b0385b3e70dec2",
+  "today_hash": "f0cebad397e86119bb979fa742829b71cc6573b183e5aa1ff3c0a2b65bec390a",
+  "n_active": 123,
+  "n_closed": 2,
+  "n_failed": 3,
+  "n_tracking": 123,
+  "n_isolated": 0,
+  "data_asof": "2026-12-14",
+  "status": "partial",
+  "discovery": {
+   "failed": 0,
+   "scanned": 529,
+   "new_candidates": 0
+  },
+  "avg_ret_from_entry": -21.454
+ },
+ {
+  "date": "2026-12-16",
   "market": "US",
   "prev_hash": "a0663e19a36ec78ea9e25110985979dd6264d2ff80a0a0bed725a0991dce551e",
   "today_hash": "b24225296981b68f243943a1f398b271cdac22c7a3e0c1bffd2ac4848276aa5b",
