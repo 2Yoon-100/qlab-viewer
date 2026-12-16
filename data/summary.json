@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:30:14.597011+00:00",
+ "generated_at": "2026-12-16T02:49:01.765768+00:00",
  "new_entries_observed": 861,
  "latest_entry_date": "2026-12-14",
  "market_health": [
@@ -11,7 +11,7 @@
   },
   {
    "market": "KR",
-   "latest_price_date": "2026-12-11",
+   "latest_price_date": "2026-12-15",
    "oldest_open_price_date": "2026-09-18",
    "open_missing_date": 0
   },
@@ -43,7 +43,7 @@
  "markets_last": {
   "FORWARD": "2026-07-12",
   "COIN": "2026-12-16",
-  "KR": "2026-12-14",
+  "KR": "2026-12-16",
   "US": "2026-12-16"
  },
  "forward_days": 158,
@@ -55,15 +55,15 @@
  ],
  "n_signals_tracked": 1904,
  "n_covered": 1836,
- "n_closed_total": 191,
+ "n_closed_total": 193,
  "n_voided": 1,
  "live": {
   "n_tracked": 821,
   "n_with_ret": 818,
-  "avg_ret": -11.88,
-  "positive_ratio": 32.4,
-  "latest_close_date": "2026-12-14",
-  "latest_close_n": 5,
+  "avg_ret": -11.25,
+  "positive_ratio": 33.5,
+  "latest_close_date": "2026-12-15",
+  "latest_close_n": 2,
   "updated_at": "2026-12-15T15:32:49.565882+00:00",
   "breakdown": {
    "holding_covered": 821,
@@ -74,7 +74,7 @@
   "markets_last": {
    "FORWARD": "2026-07-12",
    "COIN": "2026-12-16",
-   "KR": "2026-12-14",
+   "KR": "2026-12-16",
    "US": "2026-12-16"
   }
  },
@@ -92,10 +92,10 @@
   "TP50_추세꺾임": 1
  },
  "blast_status_counts": {
-  "보유중": 802,
+  "보유중": 800,
   "검증불가(관측공백)": 552,
   "청산완료(백테스트)": 347,
-  "TP50": 106,
+  "TP50": 108,
   "검증불가(스케일)": 90,
   "만기손절": 7
  },
@@ -114,19 +114,19 @@
    }
   },
   "B-last": {
-   "n": 115,
-   "avg_ret": 34.23,
-   "win_rate": 77.4,
+   "n": 117,
+   "avg_ret": 34.24,
+   "win_rate": 77.8,
    "best": 425.67,
    "worst": -95.45,
    "reasons": {
-    "TP50": 107,
+    "TP50": 109,
     "만기손절": 8
    }
   },
   "asymmetry": {
-   "b_closed_a_holding": 19,
-   "note": "B-last가 청산한 신호 중 19건은 A-last 기준 보유중(더 높은 문턱=TP100 대기 등) — 청산 완료분만의 비교는 초기 단계에서 비대칭적입니다."
+   "b_closed_a_holding": 21,
+   "note": "B-last가 청산한 신호 중 21건은 A-last 기준 보유중(더 높은 문턱=TP100 대기 등) — 청산 완료분만의 비교는 초기 단계에서 비대칭적입니다."
   }
  },
  "source": "supabase",
@@ -140,20 +140,6 @@
    "discovery": null
   },
   {
-   "market": "KR",
-   "date": "2026-12-14",
-   "data_asof": "2026-12-11",
-   "status": "partial",
-   "failed_prices": 5,
-   "discovery": {
-    "scanned": 2770,
-    "new_candidates": 0,
-    "failed": 0
-   },
-   "observed_at": "2026-12-13T22:13:12.442567+00:00",
-   "source": "latest_run_report"
-  },
-  {
    "market": "COIN",
    "date": "2026-12-16",
    "data_asof": "2026-12-14",
@@ -165,6 +151,20 @@
     "failed": 0
    },
    "observed_at": "2026-12-15T19:27:21.974610+00:00",
+   "source": "latest_run_report"
+  },
+  {
+   "market": "KR",
+   "date": "2026-12-16",
+   "data_asof": "2026-12-15",
+   "status": "partial",
+   "failed_prices": 5,
+   "discovery": {
+    "scanned": 2771,
+    "new_candidates": 0,
+    "failed": 0
+   },
+   "observed_at": "2026-12-16T02:38:10.565033+00:00",
    "source": "latest_run_report"
   },
   {
