@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:49:01.765768+00:00",
+ "generated_at": "2026-12-16T09:36:35.445240+00:00",
  "new_entries_observed": 861,
  "latest_entry_date": "2026-12-14",
  "market_health": [
@@ -29,7 +29,7 @@
   },
   {
    "market": "US-NASDAQ",
-   "latest_price_date": "2026-12-14",
+   "latest_price_date": "2026-12-15",
    "oldest_open_price_date": "2026-09-16",
    "open_missing_date": 0
   },
@@ -170,15 +170,15 @@
   {
    "market": "US",
    "date": "2026-12-16",
-   "data_asof": "2026-12-14",
+   "data_asof": "2026-12-15",
    "status": "partial",
-   "failed_prices": 20,
+   "failed_prices": 426,
    "discovery": {
-    "scanned": 4296,
-    "new_candidates": 4,
-    "failed": 124
+    "scanned": 4294,
+    "new_candidates": 0,
+    "failed": 4231
    },
-   "observed_at": "2026-12-15T15:22:45.811687+00:00",
+   "observed_at": "2026-12-16T09:29:33.732157+00:00",
    "source": "latest_run_report"
   }
  ]
