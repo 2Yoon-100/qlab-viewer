@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:27:49.746703+00:00",
+ "generated_at": "2026-12-24T01:28:29.253432+00:00",
  "new_entries_observed": 901,
  "latest_entry_date": "2026-12-23",
  "market_health": [
@@ -29,7 +29,7 @@
   },
   {
    "market": "US-NASDAQ",
-   "latest_price_date": "2026-12-22",
+   "latest_price_date": "2026-12-23",
    "oldest_open_price_date": "2026-09-16",
    "open_missing_date": 0
   },
@@ -44,9 +44,9 @@
   "FORWARD": "2026-07-12",
   "COIN": "2026-12-23",
   "KR": "2026-12-23",
-  "US": "2026-12-23"
+  "US": "2026-12-24"
  },
- "forward_days": 165,
+ "forward_days": 166,
  "markets_tracked": [
   "COIN",
   "FORWARD",
@@ -60,8 +60,8 @@
  "live": {
   "n_tracked": 846,
   "n_with_ret": 843,
-  "avg_ret": -9.87,
-  "positive_ratio": 36.7,
+  "avg_ret": -9.89,
+  "positive_ratio": 36.5,
   "latest_close_date": "2026-12-23",
   "latest_close_n": 4,
   "updated_at": "2026-12-23T14:27:10.411784+00:00",
@@ -75,12 +75,12 @@
    "FORWARD": "2026-07-12",
    "COIN": "2026-12-23",
    "KR": "2026-12-23",
-   "US": "2026-12-23"
+   "US": "2026-12-24"
   }
  },
  "genesis_date": "2026-07-11",
- "latest_date": "2026-12-23",
- "latest_hash": "ad21d0ea04f76726c3eaf294e3873575a1016636aef66dda0184cb84012daf24",
+ "latest_date": "2026-12-24",
+ "latest_hash": "7c480ff2855d77e7e37373d8703eae33c30581b8a4f1320c535d00392fc99dd8",
  "alast_status_counts": {
   "보유중": 846,
   "검증불가(관측공백)": 571,
@@ -169,16 +169,16 @@
   },
   {
    "market": "US",
-   "date": "2026-12-23",
-   "data_asof": "2026-12-22",
+   "date": "2026-12-24",
+   "data_asof": "2026-12-23",
    "status": "partial",
    "failed_prices": 420,
    "discovery": {
-    "scanned": 4292,
+    "scanned": 4287,
     "new_candidates": 0,
-    "failed": 4019
+    "failed": 4008
    },
-   "observed_at": "2026-12-23T01:18:18.700672+00:00",
+   "observed_at": "2026-12-24T01:23:54.307443+00:00",
    "source": "latest_run_report"
   }
  ]
