@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T01:28:29.253432+00:00",
+ "generated_at": "2026-12-24T05:58:18.264817+00:00",
  "new_entries_observed": 901,
  "latest_entry_date": "2026-12-23",
  "market_health": [
   {
    "market": "ALT",
-   "latest_price_date": "2026-12-22",
+   "latest_price_date": "2026-12-23",
    "oldest_open_price_date": "2026-09-12",
    "open_missing_date": 0
   },
@@ -17,8 +17,8 @@
   },
   {
    "market": "MAJOR",
-   "latest_price_date": "2026-12-22",
-   "oldest_open_price_date": "2026-12-22",
+   "latest_price_date": "2026-12-23",
+   "oldest_open_price_date": "2026-12-23",
    "open_missing_date": 0
   },
   {
@@ -42,7 +42,7 @@
  ],
  "markets_last": {
   "FORWARD": "2026-07-12",
-  "COIN": "2026-12-23",
+  "COIN": "2026-12-24",
   "KR": "2026-12-23",
   "US": "2026-12-24"
  },
@@ -60,7 +60,7 @@
  "live": {
   "n_tracked": 846,
   "n_with_ret": 843,
-  "avg_ret": -9.89,
+  "avg_ret": -9.94,
   "positive_ratio": 36.5,
   "latest_close_date": "2026-12-23",
   "latest_close_n": 4,
@@ -73,7 +73,7 @@
   },
   "markets_last": {
    "FORWARD": "2026-07-12",
-   "COIN": "2026-12-23",
+   "COIN": "2026-12-24",
    "KR": "2026-12-23",
    "US": "2026-12-24"
   }
@@ -140,20 +140,6 @@
    "discovery": null
   },
   {
-   "market": "COIN",
-   "date": "2026-12-23",
-   "data_asof": "2026-12-22",
-   "status": "partial",
-   "failed_prices": 3,
-   "discovery": {
-    "scanned": 530,
-    "new_candidates": 0,
-    "failed": 3
-   },
-   "observed_at": "2026-12-23T05:51:06.440667+00:00",
-   "source": "latest_run_report"
-  },
-  {
    "market": "KR",
    "date": "2026-12-23",
    "data_asof": "2026-12-23",
@@ -165,6 +151,20 @@
     "failed": 0
    },
    "observed_at": "2026-12-23T14:18:34.313790+00:00",
+   "source": "latest_run_report"
+  },
+  {
+   "market": "COIN",
+   "date": "2026-12-24",
+   "data_asof": "2026-12-23",
+   "status": "partial",
+   "failed_prices": 5,
+   "discovery": {
+    "scanned": 530,
+    "new_candidates": 0,
+    "failed": 0
+   },
+   "observed_at": "2026-12-24T05:55:33.496573+00:00",
    "source": "latest_run_report"
   },
   {
