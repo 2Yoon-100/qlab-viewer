@@ -8384,6 +8384,25 @@
  },
  {
   "date": "2026-12-25",
+  "market": "KR",
+  "prev_hash": "1b2b31b13997926a61f8a6c5bd771fa8f05fb6b623d2c38a6a3116224ffb6ee6",
+  "today_hash": "ff40cb4daa1d75b5d43030540c838f61b67cf0c40f88c1ac97e0843696b9758d",
+  "n_active": 268,
+  "n_closed": 0,
+  "n_failed": 5,
+  "n_tracking": 268,
+  "n_isolated": 0,
+  "data_asof": "2026-12-24",
+  "status": "partial",
+  "discovery": {
+   "failed": 0,
+   "scanned": 2775,
+   "new_candidates": 0
+  },
+  "avg_ret_from_entry": 2.414
+ },
+ {
+  "date": "2026-12-25",
   "market": "US",
   "prev_hash": "7c480ff2855d77e7e37373d8703eae33c30581b8a4f1320c535d00392fc99dd8",
   "today_hash": "56cbb2baba93139d438614062652ac330661b10d4e376d412bab64eea39458e6",

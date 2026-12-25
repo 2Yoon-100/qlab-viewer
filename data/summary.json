@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:51:54.118269+00:00",
+ "generated_at": "2026-12-25T14:26:25.583536+00:00",
  "new_entries_observed": 904,
  "latest_entry_date": "2026-12-24",
  "market_health": [
@@ -43,7 +43,7 @@
  "markets_last": {
   "FORWARD": "2026-07-12",
   "COIN": "2026-12-25",
-  "KR": "2026-12-24",
+  "KR": "2026-12-25",
   "US": "2026-12-25"
  },
  "forward_days": 167,
@@ -74,7 +74,7 @@
   "markets_last": {
    "FORWARD": "2026-07-12",
    "COIN": "2026-12-25",
-   "KR": "2026-12-24",
+   "KR": "2026-12-25",
    "US": "2026-12-25"
   }
  },
@@ -140,20 +140,6 @@
    "discovery": null
   },
   {
-   "market": "KR",
-   "date": "2026-12-24",
-   "data_asof": "2026-12-24",
-   "status": "partial",
-   "failed_prices": 5,
-   "discovery": {
-    "scanned": 2775,
-    "new_candidates": 2,
-    "failed": 0
-   },
-   "observed_at": "2026-12-24T14:19:40.792819+00:00",
-   "source": "latest_run_report"
-  },
-  {
    "market": "COIN",
    "date": "2026-12-25",
    "data_asof": "2026-12-24",
@@ -165,6 +151,20 @@
     "failed": 0
    },
    "observed_at": "2026-12-25T05:48:50.694667+00:00",
+   "source": "latest_run_report"
+  },
+  {
+   "market": "KR",
+   "date": "2026-12-25",
+   "data_asof": "2026-12-24",
+   "status": "partial",
+   "failed_prices": 5,
+   "discovery": {
+    "scanned": 2775,
+    "new_candidates": 0,
+    "failed": 0
+   },
+   "observed_at": "2026-12-25T14:16:25.407183+00:00",
    "source": "latest_run_report"
   },
   {
