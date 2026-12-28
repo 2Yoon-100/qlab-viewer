@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:06:26.068974+00:00",
+ "generated_at": "2026-12-28T01:06:49.814205+00:00",
  "new_entries_observed": 908,
  "latest_entry_date": "2026-12-24",
  "market_health": [
@@ -44,9 +44,9 @@
   "FORWARD": "2026-07-12",
   "COIN": "2026-12-27",
   "KR": "2026-12-27",
-  "US": "2026-12-27"
+  "US": "2026-12-28"
  },
- "forward_days": 169,
+ "forward_days": 170,
  "markets_tracked": [
   "COIN",
   "FORWARD",
@@ -75,12 +75,12 @@
    "FORWARD": "2026-07-12",
    "COIN": "2026-12-27",
    "KR": "2026-12-27",
-   "US": "2026-12-27"
+   "US": "2026-12-28"
   }
  },
  "genesis_date": "2026-07-11",
- "latest_date": "2026-12-27",
- "latest_hash": "c01a0cdd534c71834740a91d47f79147011412eac8a55883840ebe79ecd37390",
+ "latest_date": "2026-12-28",
+ "latest_hash": "4b5582bef7e8a91ee2f78da286fa979599cdd2368c975bf5ca725f481119e461",
  "alast_status_counts": {
   "보유중": 851,
   "검증불가(관측공백)": 571,
@@ -169,16 +169,16 @@
   },
   {
    "market": "US",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "data_asof": "2026-12-24",
    "status": "partial",
    "failed_prices": 28,
    "discovery": {
     "scanned": 4284,
     "new_candidates": 0,
-    "failed": 126
+    "failed": 125
    },
-   "observed_at": "2026-12-27T00:39:38.457523+00:00",
+   "observed_at": "2026-12-28T00:58:51.366228+00:00",
    "source": "latest_run_report"
   }
  ]
