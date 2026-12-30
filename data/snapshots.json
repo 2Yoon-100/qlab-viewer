@@ -8631,6 +8631,25 @@
  },
  {
   "date": "2026-12-30",
+  "market": "COIN",
+  "prev_hash": "922d4a81d818d825fc032cee009c9602048175ead7710abdf14acfa29dbb2229",
+  "today_hash": "d678b7e321451024de0fb5e64207cf7a1656099fc39a47eb3a8fbfab24d36856",
+  "n_active": 120,
+  "n_closed": 0,
+  "n_failed": 5,
+  "n_tracking": 120,
+  "n_isolated": 0,
+  "data_asof": "2026-12-29",
+  "status": "partial",
+  "discovery": {
+   "failed": 0,
+   "scanned": 530,
+   "new_candidates": 0
+  },
+  "avg_ret_from_entry": -19.316
+ },
+ {
+  "date": "2026-12-30",
   "market": "KR",
   "prev_hash": "646209dcd919cc2abef648cbf2f789ad32d18551c0802b3651e937a3d7f8691f",
   "today_hash": "c52726d31b12abec6e690b68209d6482d2a93fec684ff6951f6b048e3250dfca",
