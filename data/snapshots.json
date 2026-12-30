@@ -8647,5 +8647,24 @@
    "new_candidates": 1
   },
   "avg_ret_from_entry": 3.554
+ },
+ {
+  "date": "2026-12-30",
+  "market": "US",
+  "prev_hash": "772c5e271fa74b68a6632983d317464ea86e83a7087ad15946c1c1680bbbe3cd",
+  "today_hash": "5984cb95fa0e547eb5ac82c33057e61992c696c42b68bd77d09bfc8ec91d8e9d",
+  "n_active": 35,
+  "n_closed": 0,
+  "n_failed": 420,
+  "n_tracking": 35,
+  "n_isolated": 0,
+  "data_asof": "2026-12-29",
+  "status": "partial",
+  "discovery": {
+   "failed": 3995,
+   "scanned": 4289,
+   "new_candidates": 1
+  },
+  "avg_ret_from_entry": -5.084
  }
 ]
