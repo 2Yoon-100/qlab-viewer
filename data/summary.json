@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T06:06:43.141598+00:00",
- "new_entries_observed": 918,
- "latest_entry_date": "2026-12-29",
+ "generated_at": "2026-12-30T14:49:14.410590+00:00",
+ "new_entries_observed": 919,
+ "latest_entry_date": "2026-12-30",
  "market_health": [
   {
    "market": "ALT",
@@ -11,7 +11,7 @@
   },
   {
    "market": "KR",
-   "latest_price_date": "2026-12-29",
+   "latest_price_date": "2026-12-30",
    "oldest_open_price_date": "2026-09-18",
    "open_missing_date": 0
   },
@@ -53,23 +53,23 @@
   "KR",
   "US"
  ],
- "n_signals_tracked": 1961,
- "n_covered": 1893,
- "n_closed_total": 244,
+ "n_signals_tracked": 1962,
+ "n_covered": 1894,
+ "n_closed_total": 247,
  "n_voided": 1,
  "live": {
-  "n_tracked": 855,
-  "n_with_ret": 852,
-  "avg_ret": -10.33,
-  "positive_ratio": 35.7,
-  "latest_close_date": "2026-12-29",
-  "latest_close_n": 2,
-  "updated_at": "2026-12-30T01:54:11.5752+00:00",
+  "n_tracked": 856,
+  "n_with_ret": 853,
+  "avg_ret": -9.78,
+  "positive_ratio": 37.3,
+  "latest_close_date": "2026-12-30",
+  "latest_close_n": 3,
+  "updated_at": "2026-12-30T14:48:32.656749+00:00",
   "breakdown": {
-   "holding_covered": 855,
+   "holding_covered": 856,
    "closed_backtest": 347,
-   "covered_total": 1893,
-   "active_total": 1961
+   "covered_total": 1894,
+   "active_total": 1962
   },
   "markets_last": {
    "FORWARD": "2026-07-12",
@@ -82,7 +82,7 @@
  "latest_date": "2026-12-30",
  "latest_hash": "5984cb95fa0e547eb5ac82c33057e61992c696c42b68bd77d09bfc8ec91d8e9d",
  "alast_status_counts": {
-  "보유중": 855,
+  "보유중": 856,
   "검증불가(관측공백)": 571,
   "청산완료(백테스트)": 347,
   "검증불가(스케일)": 90,
@@ -92,10 +92,10 @@
   "TP50_추세꺾임": 1
  },
  "blast_status_counts": {
-  "보유중": 829,
+  "보유중": 827,
   "검증불가(관측공백)": 552,
   "청산완료(백테스트)": 347,
-  "TP50": 136,
+  "TP50": 139,
   "검증불가(스케일)": 90,
   "만기손절": 7
  },
@@ -114,19 +114,19 @@
    }
   },
   "B-last": {
-   "n": 145,
-   "avg_ret": 37.43,
-   "win_rate": 77.2,
+   "n": 148,
+   "avg_ret": 37.56,
+   "win_rate": 77.7,
    "best": 425.67,
    "worst": -95.45,
    "reasons": {
-    "TP50": 137,
+    "TP50": 140,
     "만기손절": 8
    }
   },
   "asymmetry": {
-   "b_closed_a_holding": 26,
-   "note": "B-last가 청산한 신호 중 26건은 A-last 기준 보유중(더 높은 문턱=TP100 대기 등) — 청산 완료분만의 비교는 초기 단계에서 비대칭적입니다."
+   "b_closed_a_holding": 29,
+   "note": "B-last가 청산한 신호 중 29건은 A-last 기준 보유중(더 높은 문턱=TP100 대기 등) — 청산 완료분만의 비교는 초기 단계에서 비대칭적입니다."
   }
  },
  "source": "supabase",
@@ -156,7 +156,7 @@
   {
    "market": "KR",
    "date": "2026-12-30",
-   "data_asof": "2026-12-29",
+   "data_asof": "2026-12-30",
    "status": "partial",
    "failed_prices": 5,
    "discovery": {
@@ -164,7 +164,7 @@
     "new_candidates": 1,
     "failed": 0
    },
-   "observed_at": "2026-12-29T15:25:08.270428+00:00",
+   "observed_at": "2026-12-30T14:41:48.493758+00:00",
    "source": "latest_run_report"
   },
   {
