@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T01:46:27.122587+00:00",
+ "generated_at": "2026-12-31T06:05:54.369414+00:00",
  "new_entries_observed": 919,
  "latest_entry_date": "2026-12-30",
  "market_health": [
   {
    "market": "ALT",
-   "latest_price_date": "2026-12-29",
+   "latest_price_date": "2026-12-30",
    "oldest_open_price_date": "2026-09-12",
    "open_missing_date": 0
   },
@@ -17,8 +17,8 @@
   },
   {
    "market": "MAJOR",
-   "latest_price_date": "2026-12-29",
-   "oldest_open_price_date": "2026-12-29",
+   "latest_price_date": "2026-12-30",
+   "oldest_open_price_date": "2026-12-30",
    "open_missing_date": 0
   },
   {
@@ -42,7 +42,7 @@
  ],
  "markets_last": {
   "FORWARD": "2026-07-12",
-  "COIN": "2026-12-30",
+  "COIN": "2026-12-31",
   "KR": "2026-12-30",
   "US": "2026-12-31"
  },
@@ -60,8 +60,8 @@
  "live": {
   "n_tracked": 856,
   "n_with_ret": 853,
-  "avg_ret": -9.78,
-  "positive_ratio": 37.6,
+  "avg_ret": -9.5,
+  "positive_ratio": 38.6,
   "latest_close_date": "2026-12-30",
   "latest_close_n": 3,
   "updated_at": "2026-12-30T14:48:32.656749+00:00",
@@ -73,7 +73,7 @@
   },
   "markets_last": {
    "FORWARD": "2026-07-12",
-   "COIN": "2026-12-30",
+   "COIN": "2026-12-31",
    "KR": "2026-12-30",
    "US": "2026-12-31"
   }
@@ -140,20 +140,6 @@
    "discovery": null
   },
   {
-   "market": "COIN",
-   "date": "2026-12-30",
-   "data_asof": "2026-12-29",
-   "status": "partial",
-   "failed_prices": 5,
-   "discovery": {
-    "scanned": 530,
-    "new_candidates": 0,
-    "failed": 0
-   },
-   "observed_at": "2026-12-30T06:04:27.125823+00:00",
-   "source": "latest_run_report"
-  },
-  {
    "market": "KR",
    "date": "2026-12-30",
    "data_asof": "2026-12-30",
@@ -165,6 +151,20 @@
     "failed": 0
    },
    "observed_at": "2026-12-30T14:41:48.493758+00:00",
+   "source": "latest_run_report"
+  },
+  {
+   "market": "COIN",
+   "date": "2026-12-31",
+   "data_asof": "2026-12-30",
+   "status": "partial",
+   "failed_prices": 5,
+   "discovery": {
+    "scanned": 530,
+    "new_candidates": 0,
+    "failed": 0
+   },
+   "observed_at": "2026-12-31T06:03:55.577871+00:00",
    "source": "latest_run_report"
   },
   {
