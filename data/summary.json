@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T01:56:37.727504+00:00",
- "new_entries_observed": 920,
+ "generated_at": "2027-01-01T06:42:05.954569+00:00",
+ "new_entries_observed": 921,
  "latest_entry_date": "2026-12-31",
  "market_health": [
   {
    "market": "ALT",
-   "latest_price_date": "2026-12-30",
+   "latest_price_date": "2026-12-31",
    "oldest_open_price_date": "2026-09-12",
    "open_missing_date": 0
   },
@@ -17,8 +17,8 @@
   },
   {
    "market": "MAJOR",
-   "latest_price_date": "2026-12-30",
-   "oldest_open_price_date": "2026-12-30",
+   "latest_price_date": "2026-12-31",
+   "oldest_open_price_date": "2026-12-31",
    "open_missing_date": 0
   },
   {
@@ -42,7 +42,7 @@
  ],
  "markets_last": {
   "FORWARD": "2026-07-12",
-  "COIN": "2026-12-31",
+  "COIN": "2027-01-01",
   "KR": "2026-12-31",
   "US": "2027-01-01"
  },
@@ -53,27 +53,27 @@
   "KR",
   "US"
  ],
- "n_signals_tracked": 1963,
- "n_covered": 1895,
+ "n_signals_tracked": 1964,
+ "n_covered": 1896,
  "n_closed_total": 247,
  "n_voided": 1,
  "live": {
-  "n_tracked": 857,
-  "n_with_ret": 854,
-  "avg_ret": -9.44,
-  "positive_ratio": 38.6,
+  "n_tracked": 858,
+  "n_with_ret": 855,
+  "avg_ret": -9.58,
+  "positive_ratio": 38.7,
   "latest_close_date": "2026-12-30",
   "latest_close_n": 3,
-  "updated_at": "2027-01-01T01:55:34.78983+00:00",
+  "updated_at": "2027-01-01T06:41:23.819645+00:00",
   "breakdown": {
-   "holding_covered": 857,
+   "holding_covered": 858,
    "closed_backtest": 347,
-   "covered_total": 1895,
-   "active_total": 1963
+   "covered_total": 1896,
+   "active_total": 1964
   },
   "markets_last": {
    "FORWARD": "2026-07-12",
-   "COIN": "2026-12-31",
+   "COIN": "2027-01-01",
    "KR": "2026-12-31",
    "US": "2027-01-01"
   }
@@ -82,7 +82,7 @@
  "latest_date": "2027-01-01",
  "latest_hash": "af0c42a5c44c1c3196b02a369ce6cee427f6d66be5027853c2f9b9c0cc67b990",
  "alast_status_counts": {
-  "보유중": 857,
+  "보유중": 858,
   "검증불가(관측공백)": 571,
   "청산완료(백테스트)": 347,
   "검증불가(스케일)": 90,
@@ -92,7 +92,7 @@
   "TP50_추세꺾임": 1
  },
  "blast_status_counts": {
-  "보유중": 828,
+  "보유중": 829,
   "검증불가(관측공백)": 552,
   "청산완료(백테스트)": 347,
   "TP50": 139,
@@ -140,20 +140,6 @@
    "discovery": null
   },
   {
-   "market": "COIN",
-   "date": "2026-12-31",
-   "data_asof": "2026-12-30",
-   "status": "partial",
-   "failed_prices": 5,
-   "discovery": {
-    "scanned": 530,
-    "new_candidates": 0,
-    "failed": 0
-   },
-   "observed_at": "2026-12-31T06:03:55.577871+00:00",
-   "source": "latest_run_report"
-  },
-  {
    "market": "KR",
    "date": "2026-12-31",
    "data_asof": "2026-12-30",
@@ -165,6 +151,20 @@
     "failed": 0
    },
    "observed_at": "2026-12-31T14:53:16.442890+00:00",
+   "source": "latest_run_report"
+  },
+  {
+   "market": "COIN",
+   "date": "2027-01-01",
+   "data_asof": "2026-12-31",
+   "status": "partial",
+   "failed_prices": 5,
+   "discovery": {
+    "scanned": 530,
+    "new_candidates": 1,
+    "failed": 0
+   },
+   "observed_at": "2027-01-01T06:39:02.714741+00:00",
    "source": "latest_run_report"
   },
   {
